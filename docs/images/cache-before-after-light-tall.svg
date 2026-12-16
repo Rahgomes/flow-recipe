@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 400 719" width="400" height="719" role="img" aria-labelledby="r5e2427t r5e2427d" lang="en" data-duration="9" data-steps="0.7 3.9">
+<title id="r5e2427t">The same page, with and without cache</title><desc id="r5e2427d">Illustrative numbers for a product page opened by a returning visitor</desc>
+<style>#r5e2427 text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}#r5e2427 text.r5e2427m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}@keyframes r5e2427k0{0%{opacity:0.48}11.11%{opacity:0.48}15.56%{opacity:1}95%{opacity:1}100%{opacity:0.48}}@keyframes r5e2427k1{0%{opacity:0.48}16.67%{opacity:0.48}21.11%{opacity:1}95%{opacity:1}100%{opacity:0.48}}@keyframes r5e2427k2{0%{opacity:0.48}22.22%{opacity:0.48}26.67%{opacity:1}95%{opacity:1}100%{opacity:0.48}}@keyframes r5e2427k3{0%{transform:scaleX(0)}27.78%{transform:scaleX(0)}37.78%{transform:scaleX(1);opacity:1}95%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}@keyframes r5e2427k4{0%{opacity:0.48}43.33%{opacity:0.48}47.78%{opacity:1}95%{opacity:1}100%{opacity:0.48}}@keyframes r5e2427k5{0%{opacity:0.48}46.67%{opacity:0.48}51.11%{opacity:1}95%{opacity:1}100%{opacity:0.48}}@keyframes r5e2427k6{0%{opacity:0.48}52.22%{opacity:0.48}56.67%{opacity:1}95%{opacity:1}100%{opacity:0.48}}@keyframes r5e2427k7{0%{opacity:0.48}57.78%{opacity:0.48}62.22%{opacity:1}95%{opacity:1}100%{opacity:0.48}}@keyframes r5e2427k8{0%{transform:scaleX(0)}63.33%{transform:scaleX(0)}73.33%{transform:scaleX(1);opacity:1}95%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}@keyframes r5e2427k9{0%{opacity:0}7.78%{opacity:0}10.56%{opacity:1}40.56%{opacity:1}43.33%{opacity:0}100%{opacity:0}}@keyframes r5e2427k10{0%{opacity:0}43.33%{opacity:0}46.11%{opacity:1}95%{opacity:1}100%{opacity:0}}@keyframes r5e2427k11{0%{opacity:0}7.78%{opacity:0}10.56%{opacity:1}95%{opacity:1}100%{opacity:0}}@media (prefers-reduced-motion:reduce){#r5e2427 *{animation:none!important}}#still:target *{animation:none!important}</style>
+<defs><pattern id="r5e2427g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#bfd9cf" opacity=".38"/></pattern><linearGradient id="r5e2427b" x2="1" y2="1"><stop stop-color="#f9fdfc"/><stop offset="1" stop-color="#f3f9e9"/></linearGradient><radialGradient id="r5e2427h" gradientUnits="userSpaceOnUse" cx="328" cy="0" r="168"><stop stop-color="#1c805c" stop-opacity=".16"/><stop offset="1" stop-color="#1c805c" stop-opacity="0"/></radialGradient></defs>
+<g id="r5e2427"><rect x=".6" y=".6" width="398.8" height="717.8" rx="18" fill="url(#r5e2427b)" stroke="#bfd9cf" stroke-width="1.2"/><rect x="1" y="1" width="398" height="717" rx="17" fill="url(#r5e2427g)"/><rect x="1" y="1" width="398" height="717" rx="17" fill="url(#r5e2427h)"/>
+<text x="18" y="46.84" font-size="22" font-weight="750" fill="#142a22" letter-spacing="-.2">The same page, <tspan fill="#1c805c">with</tspan></text>
+<text x="18" y="73.68" font-size="22" font-weight="750" fill="#142a22" letter-spacing="-.2"><tspan fill="#1c805c">and without cache</tspan></text>
+<text x="18" y="96.23" font-size="13" font-weight="400" fill="#49655b">Illustrative numbers for a product</text>
+<text x="18" y="113.78" font-size="13" font-weight="400" fill="#49655b">page opened by a returning visitor</text>
+<rect x="18" y="136.78" width="364" height="244" rx="16" fill="#000" opacity=".13"/>
+<rect x="18" y="132.78" width="364" height="244" rx="16" fill="#ffffff" stroke="#bfd9cf" stroke-width="1.2"/>
+<rect x="36" y="132.18" width="46" height="2.4" rx="1.2" fill="#a16207"/>
+<g>
+<g transform="translate(58 168.8) scale(0.74)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-21-18V18C-21 23-12 27 0 27S21 23 21 18V-18" fill="#eef9f5" stroke="#a16207" stroke-width="1.6"/><path d="M-21-18C-21-13-12-9 0-9S21-13 21-18S12-27 0-27S-21-23-21-18Z" fill="#a16207" stroke="#a16207" stroke-width="1.6" fill-opacity=".35"/><path d="M-21-4C-21 1-12 5 0 5S21 1 21-4M-21 9C-21 14-12 18 0 18S21 14 21 9" fill="none" stroke="#a16207" stroke-width="1.6"/><circle cx="13" cy="5" r="2" fill="#15803d" stroke="none"/><circle cx="13" cy="18" r="2" fill="#15803d" stroke="none"/></g>
+<text x="92" y="175.08" font-size="18" font-weight="700" fill="#142a22" data-box="92 145.78 274 46">Without cache</text>
+</g>
+<g style="animation:r5e2427k0 9s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="32" y="198.78" width="336" height="31" rx="9" fill="#eef9f5"/>
+<path d="M-4-4L4 4M4-4L-4 4" transform="translate(49.0 214.3)" fill="none" stroke="#a16207" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="66" y="218.83" font-size="13" font-weight="500" fill="#142a22" data-box="66 198.78 290 31">Every visit runs 12 queries</text>
+</g>
+<g style="animation:r5e2427k1 9s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="32" y="236.78" width="336" height="31" rx="9" fill="#eef9f5"/>
+<path d="M-4-4L4 4M4-4L-4 4" transform="translate(49.0 252.3)" fill="none" stroke="#a16207" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="66" y="256.83" font-size="13" font-weight="500" fill="#142a22" data-box="66 236.78 290 31">The database repeats the same work</text>
+</g>
+<g style="animation:r5e2427k2 9s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="32" y="274.78" width="336" height="31" rx="9" fill="#eef9f5"/>
+<path d="M-4-4L4 4M4-4L-4 4" transform="translate(49.0 290.3)" fill="none" stroke="#a16207" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="66" y="294.83" font-size="13" font-weight="500" fill="#142a22" data-box="66 274.78 290 31">Traffic peaks reach the disk</text>
+</g>
+<text x="38" y="332.15" font-size="12.5" font-weight="500" fill="#49655b" data-box="38 316.78 162 22">Time to answer</text>
+<text x="362" y="333.38" font-size="16" font-weight="750" fill="#a16207" text-anchor="end" data-box="200 316.78 162 22">820 ms</text>
+<rect x="38" y="343.78" width="324" height="10" rx="5" fill="#eef9f5" stroke="#bfd9cf" stroke-width="1"/>
+<g transform="translate(38.0 343.8)"><rect width="324.0" height="10" rx="5" fill="#a16207" style="animation:r5e2427k3 9s cubic-bezier(.22,.8,.3,1) infinite"/></g>
+<rect x="18" y="400.78" width="364" height="244" rx="16" fill="#000" opacity=".13"/>
+<rect x="18" y="396.78" width="364" height="244" rx="16" fill="#ffffff" stroke="#bfd9cf" stroke-width="1.2"/>
+<rect x="36" y="396.18" width="46" height="2.4" rx="1.2" fill="#15803d"/>
+<g style="animation:r5e2427k4 9s cubic-bezier(.22,.8,.3,1) infinite">
+<g transform="translate(58 432.8) scale(0.74)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4-29L-19 4H-2L-5 29L20-7H3Z" fill="#15803d" stroke="#15803d" stroke-width="1.6" fill-opacity=".4"/></g>
+<text x="92" y="439.08" font-size="18" font-weight="700" fill="#142a22" data-box="92 409.78 274 46">With cache</text>
+</g>
+<g style="animation:r5e2427k5 9s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="32" y="462.78" width="336" height="31" rx="9" fill="#eef9f5"/>
+<path d="M-5 0L-1 4L5.5-4" transform="translate(49.0 478.3)" fill="none" stroke="#15803d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="66" y="482.83" font-size="13" font-weight="500" fill="#142a22" data-box="66 462.78 290 31">The first visit stores the result</text>
+</g>
+<g style="animation:r5e2427k6 9s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="32" y="500.78" width="336" height="31" rx="9" fill="#eef9f5"/>
+<path d="M-5 0L-1 4L5.5-4" transform="translate(49.0 516.3)" fill="none" stroke="#15803d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="66" y="520.83" font-size="13" font-weight="500" fill="#142a22" data-box="66 500.78 290 31">The next ones read from memory</text>
+</g>
+<g style="animation:r5e2427k7 9s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="32" y="538.78" width="336" height="31" rx="9" fill="#eef9f5"/>
+<path d="M-5 0L-1 4L5.5-4" transform="translate(49.0 554.3)" fill="none" stroke="#15803d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="66" y="558.83" font-size="13" font-weight="500" fill="#142a22" data-box="66 538.78 290 31">The database rests during peaks</text>
+</g>
+<text x="38" y="596.15" font-size="12.5" font-weight="500" fill="#49655b" data-box="38 580.78 162 22">Time to answer</text>
+<text x="362" y="597.38" font-size="16" font-weight="750" fill="#15803d" text-anchor="end" data-box="200 580.78 162 22">45 ms</text>
+<rect x="38" y="607.78" width="324" height="10" rx="5" fill="#eef9f5" stroke="#bfd9cf" stroke-width="1"/>
+<g transform="translate(38.0 607.8)"><rect width="17.8" height="10" rx="5" fill="#15803d" style="animation:r5e2427k8 9s cubic-bezier(.22,.8,.3,1) infinite"/></g>
+<g style="animation:r5e2427k9 9s cubic-bezier(.22,.8,.3,1) infinite" opacity="0">
+<text x="200" y="672.08" font-size="14.5" font-weight="500" fill="#49655b" text-anchor="middle" data-box="28 645 344 44">Without cache, each visit pays the full price</text>
+</g>
+<g style="animation:r5e2427k10 9s cubic-bezier(.22,.8,.3,1) infinite">
+<text x="200" y="672.08" font-size="14.5" font-weight="500" fill="#49655b" text-anchor="middle" data-box="28 645 344 44">With cache, only the first visit waits</text>
+</g>
+<rect x="177" y="697" width="20" height="3.4" rx="1.7" fill="#bfd9cf"/>
+<rect x="177" y="697" width="20" height="3.4" rx="1.7" fill="#1c805c" style="animation:r5e2427k11 9s cubic-bezier(.22,.8,.3,1) infinite"/>
+<rect x="203" y="697" width="20" height="3.4" rx="1.7" fill="#bfd9cf"/>
+<rect x="203" y="697" width="20" height="3.4" rx="1.7" fill="#1c805c" style="animation:r5e2427k10 9s cubic-bezier(.22,.8,.3,1) infinite"/>
+</g></svg>

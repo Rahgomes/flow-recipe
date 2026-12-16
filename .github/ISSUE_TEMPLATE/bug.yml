@@ -1,0 +1,18 @@
+name: Something looks wrong
+description: A scene that breaks, overlaps, or an error that does not help
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: Scene file
+      description: The smallest JSON that shows the problem. Remove anything private.
+      render: json
+    validations: { required: true }
+  - type: textarea
+    attributes:
+      label: What happened and what you expected
+      description: A screenshot or the contact sheet helps a lot.
+    validations: { required: true }
+  - type: input
+    attributes:
+      label: Version, system and browser

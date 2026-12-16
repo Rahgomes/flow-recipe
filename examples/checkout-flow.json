@@ -1,0 +1,174 @@
+{
+  "kind": "flow",
+  "title": {
+    "en": "What happens when you click Buy",
+    "pt": "O que acontece quando você clica em Comprar",
+    "es": "Qué pasa cuando haces clic en Comprar"
+  },
+  "highlight": {
+    "en": "click Buy",
+    "pt": "clica em Comprar",
+    "es": "clic en Comprar"
+  },
+  "subtitle": {
+    "en": "One request, two stores of data and a queue that keeps the answer fast",
+    "pt": "Um pedido, dois lugares de dados e uma fila que mantém a resposta rápida",
+    "es": "Una petición, dos lugares de datos y una cola que mantiene la respuesta rápida"
+  },
+  "formats": [
+    "wide",
+    "tall"
+  ],
+  "nodes": [
+    {
+      "id": "shopper",
+      "label": {
+        "en": "Shopper",
+        "pt": "Cliente",
+        "es": "Cliente"
+      },
+      "object": "person"
+    },
+    {
+      "id": "api",
+      "label": {
+        "en": "Checkout API",
+        "pt": "API de compra",
+        "es": "API de compra"
+      },
+      "object": "server"
+    },
+    {
+      "id": "pay",
+      "label": {
+        "en": "Payment",
+        "pt": "Pagamento",
+        "es": "Pago"
+      },
+      "object": "card"
+    },
+    {
+      "id": "db",
+      "label": {
+        "en": "Orders",
+        "pt": "Pedidos",
+        "es": "Pedidos"
+      },
+      "object": "database"
+    },
+    {
+      "id": "queue",
+      "label": {
+        "en": "Queue",
+        "pt": "Fila",
+        "es": "Cola"
+      },
+      "object": "queue"
+    },
+    {
+      "id": "mail",
+      "label": {
+        "en": "Receipt email",
+        "pt": "E-mail do recibo",
+        "es": "Correo del recibo"
+      },
+      "object": "envelope"
+    }
+  ],
+  "edges": [
+    [
+      "shopper",
+      "api"
+    ],
+    [
+      "api",
+      "pay"
+    ],
+    [
+      "api",
+      "db"
+    ],
+    [
+      "api",
+      "queue"
+    ],
+    [
+      "queue",
+      "mail"
+    ]
+  ],
+  "steps": [
+    {
+      "path": [
+        "shopper",
+        "api"
+      ],
+      "say": {
+        "en": "The browser sends one request and waits",
+        "pt": "O navegador manda um pedido só e espera",
+        "es": "El navegador envía una sola petición y espera"
+      },
+      "carry": "cart"
+    },
+    {
+      "path": [
+        "api",
+        "pay"
+      ],
+      "mark": {
+        "pay": "ok"
+      },
+      "say": {
+        "en": "The card is charged first",
+        "pt": "O cartão é cobrado primeiro",
+        "es": "Primero se cobra la tarjeta"
+      },
+      "carry": "coin"
+    },
+    {
+      "paths": [
+        [
+          "api",
+          "db"
+        ],
+        [
+          "api",
+          "queue"
+        ]
+      ],
+      "say": {
+        "en": "The order is saved and the slow work goes to the queue",
+        "pt": "O pedido é gravado e o trabalho lento vai para a fila",
+        "es": "El pedido se guarda y el trabajo lento va a la cola"
+      },
+      "carry": "document"
+    },
+    {
+      "path": [
+        "api",
+        "shopper"
+      ],
+      "tone": "ok",
+      "mark": {
+        "shopper": "ok"
+      },
+      "say": {
+        "en": "The shopper already has the answer",
+        "pt": "O cliente já tem a resposta",
+        "es": "El cliente ya tiene la respuesta"
+      }
+    },
+    {
+      "path": [
+        "queue",
+        "mail"
+      ],
+      "say": {
+        "en": "The email leaves later, without holding anyone",
+        "pt": "O e-mail sai depois, sem segurar ninguém",
+        "es": "El correo sale después, sin retener a nadie"
+      },
+      "carry": "envelope"
+    }
+  ]
+}

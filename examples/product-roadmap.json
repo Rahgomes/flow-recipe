@@ -1,0 +1,38 @@
+{
+  "kind": "timeline",
+  "title": "From idea to ten thousand users",
+  "highlight": "ten thousand users",
+  "subtitle": "A fictional product, one milestone per quarter",
+  "theme": "ember",
+  "formats": [
+    "wide",
+    "tall"
+  ],
+  "items": [
+    {
+      "when": "Q1",
+      "title": "Interviews",
+      "text": "30 conversations before any code",
+      "object": "team"
+    },
+    {
+      "when": "Q2",
+      "title": "First version",
+      "text": "One journey, done well",
+      "object": "code"
+    },
+    {
+      "when": "Q3",
+      "title": "Private beta",
+      "text": "200 people and a feedback button",
+      "object": "bell"
+    },
+    {
+      "when": "Q4",
+      "title": "Launch",
+      "text": "Open to everyone in three languages",
+      "object": "rocket",
+      "tone": "ok"
+    }
+  ]
+}

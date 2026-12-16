@@ -1,0 +1,64 @@
+{
+  "kind": "story",
+  "title": "The journey of an online order",
+  "highlight": "online order",
+  "subtitle": "From the tap on the phone to the door of the house",
+  "theme": "ocean",
+  "formats": [
+    "wide",
+    "tall"
+  ],
+  "panels": [
+    {
+      "title": "The order is placed",
+      "tag": "PHONE",
+      "text": "The app sends the cart once, with a key that stops a double purchase.",
+      "object": "phone",
+      "chips": [
+        {
+          "label": "Request",
+          "code": "POST /orders"
+        },
+        {
+          "label": "Protection",
+          "code": "Idempotency-Key"
+        }
+      ],
+      "say": "One tap, one order, even on a bad connection"
+    },
+    {
+      "title": "The stock is reserved",
+      "tag": "WAREHOUSE",
+      "text": "The item leaves the shelf for this order before anyone packs it.",
+      "object": "package",
+      "chips": [
+        {
+          "label": "Event",
+          "code": "stock.reserved"
+        },
+        {
+          "label": "Expires in",
+          "code": "15 min"
+        }
+      ],
+      "say": "The item is held while the payment clears"
+    },
+    {
+      "title": "The truck leaves",
+      "tag": "DELIVERY",
+      "text": "Each scan on the route becomes a message for the person waiting.",
+      "object": "truck",
+      "chips": [
+        {
+          "label": "Event",
+          "code": "parcel.scanned"
+        },
+        {
+          "label": "Channel",
+          "code": "push + email"
+        }
+      ],
+      "say": "The person follows everything without asking"
+    }
+  ]
+}

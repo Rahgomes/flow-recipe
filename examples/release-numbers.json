@@ -1,0 +1,47 @@
+{
+  "kind": "stats",
+  "title": "What changed in version 2.0",
+  "highlight": "version 2.0",
+  "subtitle": "Fictional release. The dashed mark shows where version 1.0 was",
+  "theme": "gold",
+  "formats": [
+    "wide",
+    "tall"
+  ],
+  "items": [
+    {
+      "value": "1.2 s",
+      "label": "Cold start",
+      "note": "was 3.1 s",
+      "bar": 0.39,
+      "was": 1,
+      "object": "clock"
+    },
+    {
+      "value": "94%",
+      "label": "Test coverage",
+      "note": "was 61%",
+      "bar": 0.94,
+      "was": 0.61,
+      "object": "shield",
+      "tone": "ok"
+    },
+    {
+      "value": "18 MB",
+      "label": "Download size",
+      "note": "was 42 MB",
+      "bar": 0.43,
+      "was": 1,
+      "object": "package"
+    },
+    {
+      "value": "0",
+      "label": "Open critical bugs",
+      "note": "was 7",
+      "bar": 0.02,
+      "was": 0.7,
+      "object": "flag",
+      "tone": "ok"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "kind": "cycle",
+  "title": {
+    "en": "How an AI agent works",
+    "pt": "Como um agente de IA trabalha",
+    "es": "Cómo trabaja un agente de IA"
+  },
+  "highlight": {
+    "en": "AI agent",
+    "pt": "agente de IA",
+    "es": "agente de IA"
+  },
+  "subtitle": {
+    "en": "It repeats four moves until the goal is reached",
+    "pt": "Ele repete quatro movimentos até chegar ao objetivo",
+    "es": "Repite cuatro movimientos hasta llegar al objetivo"
+  },
+  "theme": "violet",
+  "formats": [
+    "wide",
+    "tall"
+  ],
+  "center": {
+    "en": "Until it is done",
+    "pt": "Até terminar",
+    "es": "Hasta terminar"
+  },
+  "items": [
+    {
+      "title": {
+        "en": "Read",
+        "pt": "Ler",
+        "es": "Leer"
+      },
+      "text": {
+        "en": "Gathers the files and messages that matter",
+        "pt": "Reúne os arquivos e as mensagens que importam",
+        "es": "Reúne los archivos y mensajes que importan"
+      },
+      "object": "search"
+    },
+    {
+      "title": {
+        "en": "Decide",
+        "pt": "Decidir",
+        "es": "Decidir"
+      },
+      "text": {
+        "en": "Picks the next step, only one",
+        "pt": "Escolhe o próximo passo, um só",
+        "es": "Elige el próximo paso, uno solo"
+      },
+      "object": "idea"
+    },
+    {
+      "title": {
+        "en": "Act",
+        "pt": "Agir",
+        "es": "Actuar"
+      },
+      "text": {
+        "en": "Runs a tool: edits, searches, executes",
+        "pt": "Usa uma ferramenta: edita, busca, executa",
+        "es": "Usa una herramienta: edita, busca, ejecuta"
+      },
+      "object": "gear"
+    },
+    {
+      "title": {
+        "en": "Check",
+        "pt": "Conferir",
+        "es": "Comprobar"
+      },
+      "text": {
+        "en": "Compares the result with the goal",
+        "pt": "Compara o resultado com o objetivo",
+        "es": "Compara el resultado con el objetivo"
+      },
+      "object": "shield"
+    }
+  ]
+}

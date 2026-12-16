@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 400 382" width="400" height="382" role="img" aria-labelledby="rf7176bt rf7176bd" lang="en" data-duration="8.6" data-steps="0.7 2.7 4.7">
+<title id="rf7176bt">Your first scene in one minute</title><desc id="rf7176bd">Plain Python builds the SVG. A browser is only needed to review and export</desc>
+<style>#rf7176b text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}#rf7176b text.rf7176bm{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}@keyframes rf7176bk0{0%{opacity:1;transform:translateX(0)}8.14%{opacity:1;transform:translateX(0);animation-timing-function:steps(34,end)}18.6%{opacity:1;transform:translateX(246.8px)}22.09%{opacity:0;transform:translateX(246.8px)}96.51%{opacity:0;transform:translateX(246.8px)}100%{opacity:1;transform:translateX(0)}}@keyframes rf7176bk1{0%{opacity:0}20.93%{opacity:0}23.84%{opacity:1}94.77%{opacity:1}100%{opacity:0}}@keyframes rf7176bk2{0%{opacity:0}27.91%{opacity:0}30.81%{opacity:1}94.77%{opacity:1}100%{opacity:0}}@keyframes rf7176bk3{0%{opacity:1;transform:translateX(0)}31.4%{opacity:1;transform:translateX(0);animation-timing-function:steps(34,end)}41.86%{opacity:1;transform:translateX(246.8px)}45.35%{opacity:0;transform:translateX(246.8px)}96.51%{opacity:0;transform:translateX(246.8px)}100%{opacity:1;transform:translateX(0)}}@keyframes rf7176bk4{0%{opacity:0}44.19%{opacity:0}47.09%{opacity:1}94.77%{opacity:1}100%{opacity:0}}@keyframes rf7176bk5{0%{opacity:0}51.16%{opacity:0}54.07%{opacity:1}94.77%{opacity:1}100%{opacity:0}}@keyframes rf7176bk6{0%{opacity:1;transform:translateX(0)}54.65%{opacity:1;transform:translateX(0);animation-timing-function:steps(30,end)}65.12%{opacity:1;transform:translateX(217.8px)}68.6%{opacity:0;transform:translateX(217.8px)}96.51%{opacity:0;transform:translateX(217.8px)}100%{opacity:1;transform:translateX(0)}}@keyframes rf7176bk7{0%{opacity:0}67.44%{opacity:0}70.35%{opacity:1}94.77%{opacity:1}100%{opacity:0}}@media (prefers-reduced-motion:reduce){#rf7176b *{animation:none!important}}#still:target *{animation:none!important}</style>
+<defs><pattern id="rf7176bg" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#bed2da" opacity=".38"/></pattern><linearGradient id="rf7176bb" x2="1" y2="1"><stop stop-color="#f9fcfd"/><stop offset="1" stop-color="#e9eaf9"/></linearGradient><radialGradient id="rf7176bh" gradientUnits="userSpaceOnUse" cx="328" cy="0" r="168"><stop stop-color="#0671a1" stop-opacity=".16"/><stop offset="1" stop-color="#0671a1" stop-opacity="0"/></radialGradient><clipPath id="rf7176bc0"><rect x="50.5" y="176.8" width="327.5" height="19.2"/></clipPath><clipPath id="rf7176bc1"><rect x="50.5" y="226.8" width="327.5" height="19.2"/></clipPath><clipPath id="rf7176bc2"><rect x="50.5" y="297.8" width="327.5" height="19.2"/></clipPath></defs>
+<g id="rf7176b"><rect x=".6" y=".6" width="398.8" height="380.8" rx="18" fill="url(#rf7176bb)" stroke="#bed2da" stroke-width="1.2"/><rect x="1" y="1" width="398" height="380" rx="17" fill="url(#rf7176bg)"/><rect x="1" y="1" width="398" height="380" rx="17" fill="url(#rf7176bh)"/>
+<text x="18" y="46.84" font-size="22" font-weight="750" fill="#12232b" letter-spacing="-.2">Your first scene</text>
+<text x="18" y="73.68" font-size="22" font-weight="750" fill="#12232b" letter-spacing="-.2">in <tspan fill="#0671a1">one minute</tspan></text>
+<text x="18" y="96.23" font-size="13" font-weight="400" fill="#475d66">Plain Python builds the SVG. A browser</text>
+<text x="18" y="113.78" font-size="13" font-weight="400" fill="#475d66">is only needed to review and export</text>
+<rect x="18" y="136.78" width="364" height="227" rx="14" fill="#000" opacity=".13"/>
+<rect x="18" y="132.78" width="364" height="227" rx="14" fill="#ffffff" stroke="#bed2da" stroke-width="1.2"/>
+<path d="M18 164.78H382" stroke="#bed2da"/>
+<circle cx="38" cy="148.78" r="5" fill="#be123c"/>
+<circle cx="55" cy="148.78" r="5" fill="#975c07"/>
+<circle cx="72" cy="148.78" r="5" fill="#147739"/>
+<text x="200" y="152.98" font-size="12" font-weight="600" fill="#475d66" text-anchor="middle" data-box="98 136.78 204 24">flow-recipe</text>
+<g>
+<text x="36" y="190.78" font-size="12" font-weight="700" fill="#0671a1" class="rf7176bm">$</text>
+<text x="50.52" y="190.78" font-size="12" font-weight="600" fill="#12232b" class="rf7176bm" textLength="246.8">gh repo clone Rahgomes/flow-recipe</text>
+<g clip-path="url(#rf7176bc0)"><g class="rf7176bx" opacity="0" style="animation:rf7176bk0 8.6s linear infinite"><rect x="50.5" y="176.8" width="258.8" height="19.2" fill="#ffffff"/><rect x="50.5" y="179.8" width="8" height="14.4" fill="#0671a1"/></g></g>
+</g>
+<g style="animation:rf7176bk1 8.6s cubic-bezier(.22,.8,.3,1) infinite">
+<text x="36" y="214.48" font-size="12" font-weight="400" fill="#147739" class="rf7176bm" data-box="36 199.78 330 21">ready, nothing to install</text>
+</g>
+<g style="animation:rf7176bk2 8.6s cubic-bezier(.22,.8,.3,1) infinite">
+<text x="36" y="240.78" font-size="12" font-weight="700" fill="#0671a1" class="rf7176bm">$</text>
+<text x="50.52" y="240.78" font-size="12" font-weight="600" fill="#12232b" class="rf7176bm" textLength="246.8">python3 recipe.py build login.json</text>
+<g clip-path="url(#rf7176bc1)"><g class="rf7176bx" opacity="0" style="animation:rf7176bk3 8.6s linear infinite"><rect x="50.5" y="226.8" width="258.8" height="19.2" fill="#ffffff"/><rect x="50.5" y="229.8" width="8" height="14.4" fill="#0671a1"/></g></g>
+</g>
+<g style="animation:rf7176bk4 8.6s cubic-bezier(.22,.8,.3,1) infinite">
+<text x="36" y="264.48" font-size="12" font-weight="400" fill="#475d66" class="rf7176bm" data-box="36 249.78 330 21">login-dark.svg</text>
+<text x="36" y="285.48" font-size="12" font-weight="400" fill="#475d66" class="rf7176bm" data-box="36 270.78 330 21">login-light.svg</text>
+</g>
+<g style="animation:rf7176bk5 8.6s cubic-bezier(.22,.8,.3,1) infinite">
+<text x="36" y="311.78" font-size="12" font-weight="700" fill="#0671a1" class="rf7176bm">$</text>
+<text x="50.52" y="311.78" font-size="12" font-weight="600" fill="#12232b" class="rf7176bm" textLength="217.8">python3 recipe.py review *.svg</text>
+<g clip-path="url(#rf7176bc2)"><g class="rf7176bx" opacity="0" style="animation:rf7176bk6 8.6s linear infinite"><rect x="50.5" y="297.8" width="229.8" height="19.2" fill="#ffffff"/><rect x="50.5" y="300.8" width="8" height="14.4" fill="#0671a1"/></g></g>
+</g>
+<g style="animation:rf7176bk7 8.6s cubic-bezier(.22,.8,.3,1) infinite">
+<text x="36" y="335.48" font-size="12" font-weight="400" fill="#147739" class="rf7176bm" data-box="36 320.78 330 21">ok 0 problems</text>
+</g>
+</g></svg>

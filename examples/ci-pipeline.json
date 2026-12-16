@@ -1,0 +1,107 @@
+{
+  "kind": "flow",
+  "title": "From commit to production",
+  "highlight": "production",
+  "subtitle": "Written as Mermaid, animated by Flow Recipe",
+  "theme": "ember",
+  "formats": [
+    "wide",
+    "tall"
+  ],
+  "mermaid": "flowchart LR\n  commit[Commit] --> lint[Lint] & unit[Unit tests] & e2e[E2E tests]\n  lint & unit & e2e --> image[Build image]\n  image --> scan{Security scan}\n  scan -->|pass| prod[Production]\n  scan -.->|fail| commit",
+  "nodes": [
+    {
+      "id": "commit",
+      "object": "branch"
+    },
+    {
+      "id": "lint",
+      "object": "search"
+    },
+    {
+      "id": "unit",
+      "object": "code"
+    },
+    {
+      "id": "e2e",
+      "object": "browser"
+    },
+    {
+      "id": "image",
+      "object": "package"
+    },
+    {
+      "id": "scan",
+      "object": "shield"
+    },
+    {
+      "id": "prod",
+      "object": "rocket"
+    }
+  ],
+  "steps": [
+    {
+      "paths": [
+        [
+          "commit",
+          "lint"
+        ],
+        [
+          "commit",
+          "unit"
+        ],
+        [
+          "commit",
+          "e2e"
+        ]
+      ],
+      "say": "Three checks run at the same time"
+    },
+    {
+      "paths": [
+        [
+          "lint",
+          "image"
+        ],
+        [
+          "unit",
+          "image"
+        ],
+        [
+          "e2e",
+          "image"
+        ]
+      ],
+      "say": "The image is built only when all three pass"
+    },
+    {
+      "path": [
+        "image",
+        "scan"
+      ],
+      "say": "The scan looks for known flaws"
+    },
+    {
+      "path": [
+        "scan",
+        "commit"
+      ],
+      "tone": "bad",
+      "mark": {
+        "scan": "warn"
+      },
+      "say": "Found something? It goes back to whoever committed"
+    },
+    {
+      "path": [
+        "scan",
+        "prod"
+      ],
+      "tone": "ok",
+      "mark": {
+        "prod": "ok"
+      },
+      "say": "Clean: it goes live"
+    }
+  ]
+}

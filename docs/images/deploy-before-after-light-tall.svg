@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 400 919" width="400" height="919" role="img" aria-labelledby="r1802c8t r1802c8d" lang="en" data-duration="12.4" data-steps="0.7 5.6">
+<title id="r1802c8t">From manual releases to a pipeline</title><desc id="r1802c8d">Before: one person types 14 commands, releases happen on Thursdays and undoing one takes 40 minutes. After: merges pass tests and go live every day, bad versions stop at the tests, and undoing takes 2 minutes</desc>
+<style>#r1802c8 text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}#r1802c8 text.r1802c8m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}@keyframes r1802c8k0{0%{opacity:1;transform:translateY(0)}8.06%{opacity:1;transform:translateY(0);animation-timing-function:steps(7,end)}16.94%{opacity:1;transform:translateY(80.0px)}99.84%{opacity:1;transform:translateY(80.0px)}100%{opacity:1;transform:translateY(0)}}@keyframes r1802c8k1{0%{opacity:1;transform:translateY(0)}16.94%{opacity:1;transform:translateY(0);animation-timing-function:steps(7,end)}25.81%{opacity:1;transform:translateY(80.0px)}99.84%{opacity:1;transform:translateY(80.0px)}100%{opacity:1;transform:translateY(0)}}@keyframes r1802c8k2{0%{opacity:0}17.74%{opacity:0}19.76%{opacity:1}96.37%{opacity:1}100%{opacity:0}}@keyframes r1802c8k3{0%{transform:scaleX(0)}27.42%{transform:scaleX(0)}34.68%{transform:scaleX(1);opacity:1}96.37%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}@keyframes r1802c8k4{0%{opacity:0.48}45.16%{opacity:0.48}48.39%{opacity:1}96.37%{opacity:1}100%{opacity:0.48}}@keyframes r1802c8k5{0%{opacity:0;transform:translate(78px,597.8px) rotate(0deg)}46.61%{opacity:0;transform:translate(78px,597.8px) rotate(0deg)}47.58%{opacity:1;transform:translate(78px,597.8px) rotate(0deg)}57.58%{opacity:1;transform:translate(322px,597.8px) rotate(0deg)}58.87%{opacity:0;transform:translate(322px,597.8px) rotate(0deg)}100%{opacity:0;transform:translate(322px,597.8px) rotate(0deg)}}@keyframes r1802c8k6{0%{opacity:0;transform:translate(78px,597.8px) rotate(0deg)}57.13%{opacity:0;transform:translate(78px,597.8px) rotate(0deg)}58.1%{opacity:1;transform:translate(78px,597.8px) rotate(0deg)}64.76%{opacity:1;transform:translate(200px,597.8px) rotate(0deg)}65.09%{opacity:1;transform:translate(200px,597.8px) rotate(90deg)}68.1%{opacity:1;transform:translate(200px,658.8px) rotate(90deg)}69.39%{opacity:0;transform:translate(200px,658.8px) rotate(90deg)}100%{opacity:0;transform:translate(200px,658.8px) rotate(90deg)}}@keyframes r1802c8k7{0%{opacity:0;transform:translate(78px,597.8px) rotate(0deg)}67.65%{opacity:0;transform:translate(78px,597.8px) rotate(0deg)}68.61%{opacity:1;transform:translate(78px,597.8px) rotate(0deg)}78.61%{opacity:1;transform:translate(322px,597.8px) rotate(0deg)}79.9%{opacity:0;transform:translate(322px,597.8px) rotate(0deg)}100%{opacity:0;transform:translate(322px,597.8px) rotate(0deg)}}@keyframes r1802c8k8{0%{opacity:0}57.26%{opacity:0}59.27%{opacity:1}96.37%{opacity:1}100%{opacity:0}}@keyframes r1802c8k9{0%{opacity:0}59.03%{opacity:0}61.05%{opacity:1}96.37%{opacity:1}100%{opacity:0}}@keyframes r1802c8k10{0%{opacity:0}60.81%{opacity:0}62.82%{opacity:1}96.37%{opacity:1}100%{opacity:0}}@keyframes r1802c8k11{0%{opacity:0}62.58%{opacity:0}64.6%{opacity:1}96.37%{opacity:1}100%{opacity:0}}@keyframes r1802c8k12{0%{opacity:0}64.35%{opacity:0}66.37%{opacity:1}96.37%{opacity:1}100%{opacity:0}}@keyframes r1802c8k13{0%{transform:scaleX(0)}66.94%{transform:scaleX(0)}74.19%{transform:scaleX(1);opacity:1}96.37%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}@keyframes r1802c8k14{0%{opacity:0}5.65%{opacity:0}7.66%{opacity:1}43.15%{opacity:1}45.16%{opacity:0}100%{opacity:0}}@keyframes r1802c8k15{0%{opacity:0}45.16%{opacity:0}47.18%{opacity:1}96.37%{opacity:1}100%{opacity:0}}@keyframes r1802c8k16{0%{opacity:0}5.65%{opacity:0}7.66%{opacity:1}96.37%{opacity:1}100%{opacity:0}}@media (prefers-reduced-motion:reduce){#r1802c8 *{animation:none!important}}#still:target *{animation:none!important}</style>
+<defs><pattern id="r1802c8g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#dabec4" opacity=".38"/></pattern><linearGradient id="r1802c8b" x2="1" y2="1"><stop stop-color="#fdf9fa"/><stop offset="1" stop-color="#f9e9ec"/></linearGradient><radialGradient id="r1802c8h" gradientUnits="userSpaceOnUse" cx="328" cy="0" r="168"><stop stop-color="#cf1b42" stop-opacity=".16"/><stop offset="1" stop-color="#cf1b42" stop-opacity="0"/></radialGradient><clipPath id="r1802c8v0"><rect x="42.0" y="228.8" width="156.0" height="81.0"/></clipPath><clipPath id="r1802c8v1"><rect x="198.0" y="228.8" width="156.0" height="81.0"/></clipPath></defs>
+<g id="r1802c8"><rect x=".6" y=".6" width="398.8" height="917.8" rx="18" fill="url(#r1802c8b)" stroke="#dabec4" stroke-width="1.2"/><rect x="1" y="1" width="398" height="917" rx="17" fill="url(#r1802c8g)"/><rect x="1" y="1" width="398" height="917" rx="17" fill="url(#r1802c8h)"/>
+<text x="18" y="46.84" font-size="22" font-weight="750" fill="#2b1218" letter-spacing="-.2">From manual releases</text>
+<text x="18" y="73.68" font-size="22" font-weight="750" fill="#2b1218" letter-spacing="-.2">to a <tspan fill="#cf1b42">pipeline</tspan></text>
+<text x="18" y="96.23" font-size="13" font-weight="400" fill="#66474e">An illustrative team, before and</text>
+<text x="18" y="113.78" font-size="13" font-weight="400" fill="#66474e">after automating its releases</text>
+<rect x="18" y="136.78" width="364" height="344" rx="16" fill="#000" opacity=".13"/>
+<rect x="18" y="132.78" width="364" height="344" rx="16" fill="#ffffff" stroke="#dabec4" stroke-width="1.2"/>
+<rect x="36" y="132.18" width="46" height="2.4" rx="1.2" fill="#66474e"/>
+<g>
+<rect x="36" y="156.78" width="78.13" height="24" rx="12" fill="#f9eef0" stroke="#dabec4" stroke-width="1.2"/>
+<text x="75.06" y="172.81" font-size="11.5" font-weight="750" fill="#2b1218" text-anchor="middle" data-box="36 156.78 78.13 24">BEFORE</text>
+<text x="126.13" y="175.08" font-size="18" font-weight="700" fill="#2b1218" data-box="126.13 145.78 239.87 46">By hand</text>
+</g>
+<rect x="34" y="198.78" width="332" height="118" rx="11" fill="#fdf9fa" stroke="#dabec4" stroke-width="1.2"/>
+<path d="M34.0 223.8h332.0" stroke="#dabec4"/>
+<text x="46" y="215.98" font-size="12" font-weight="650" fill="#2b1218" class="r1802c8m" data-box="46 200.78 152 22">ssh</text>
+<text x="354" y="215.98" font-size="12" font-weight="600" fill="#66474e" text-anchor="end" data-box="200 200.78 154 22">14 commands</text>
+<path d="M46.0 232.5l3.2 3-3.2 3" fill="none" stroke="#66474e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M56.0 235.5h59.8" stroke="#66474e" stroke-width="3.4" stroke-linecap="round" opacity=".75"/>
+<path d="M46.0 243.9l3.2 3-3.2 3" fill="none" stroke="#66474e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M56.0 246.9h80.6" stroke="#66474e" stroke-width="3.4" stroke-linecap="round" opacity=".75"/>
+<path d="M46.0 255.4l3.2 3-3.2 3" fill="none" stroke="#66474e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M56.0 258.4h101.4" stroke="#66474e" stroke-width="3.4" stroke-linecap="round" opacity=".75"/>
+<path d="M46.0 266.8l3.2 3-3.2 3" fill="none" stroke="#66474e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M56.0 269.8h65.0" stroke="#66474e" stroke-width="3.4" stroke-linecap="round" opacity=".75"/>
+<path d="M46.0 278.2l3.2 3-3.2 3" fill="none" stroke="#66474e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M56.0 281.2h85.8" stroke="#66474e" stroke-width="3.4" stroke-linecap="round" opacity=".75"/>
+<path d="M46.0 289.6l3.2 3-3.2 3" fill="none" stroke="#66474e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M56.0 292.6h106.6" stroke="#66474e" stroke-width="3.4" stroke-linecap="round" opacity=".75"/>
+<path d="M46.0 301.1l3.2 3-3.2 3" fill="none" stroke="#66474e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M56.0 304.1h70.2" stroke="#66474e" stroke-width="3.4" stroke-linecap="round" opacity=".75"/>
+<path d="M202.0 232.5l3.2 3-3.2 3" fill="none" stroke="#66474e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M212.0 235.5h91.0" stroke="#66474e" stroke-width="3.4" stroke-linecap="round" opacity=".75"/>
+<path d="M202.0 243.9l3.2 3-3.2 3" fill="none" stroke="#66474e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M212.0 246.9h111.8" stroke="#66474e" stroke-width="3.4" stroke-linecap="round" opacity=".75"/>
+<path d="M202.0 255.4l3.2 3-3.2 3" fill="none" stroke="#66474e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M212.0 258.4h75.4" stroke="#66474e" stroke-width="3.4" stroke-linecap="round" opacity=".75"/>
+<path d="M202.0 266.8l3.2 3-3.2 3" fill="none" stroke="#66474e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M212.0 269.8h96.2" stroke="#66474e" stroke-width="3.4" stroke-linecap="round" opacity=".75"/>
+<path d="M202.0 278.2l3.2 3-3.2 3" fill="none" stroke="#66474e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M212.0 281.2h59.8" stroke="#66474e" stroke-width="3.4" stroke-linecap="round" opacity=".75"/>
+<path d="M202.0 289.6l3.2 3-3.2 3" fill="none" stroke="#66474e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M212.0 292.6h80.6" stroke="#66474e" stroke-width="3.4" stroke-linecap="round" opacity=".75"/>
+<path d="M202.0 301.1l3.2 3-3.2 3" fill="none" stroke="#66474e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M212.0 304.1h101.4" stroke="#66474e" stroke-width="3.4" stroke-linecap="round" opacity=".75"/>
+<g clip-path="url(#r1802c8v0)"><rect class="r1802c8x" opacity="0" x="42.0" y="228.8" width="156.0" height="81.0" fill="#fdf9fa" style="animation:r1802c8k0 12.4s linear infinite"/></g>
+<g clip-path="url(#r1802c8v1)"><rect class="r1802c8x" opacity="0" x="198.0" y="228.8" width="156.0" height="81.0" fill="#fdf9fa" style="animation:r1802c8k1 12.4s linear infinite"/></g>
+<text x="36" y="343.15" font-size="12.5" font-weight="500" fill="#66474e" data-box="36 328.78 166 20">Releases</text>
+<text x="364" y="343.68" font-size="14" font-weight="700" fill="#66474e" text-anchor="end" data-box="200 328.78 164 20">Thursdays only</text>
+<rect x="34" y="352.78" width="61.6" height="27" rx="7" fill="#f9eef0" stroke="#dabec4" stroke-width="1.2"/>
+<text x="64.8" y="395.3" font-size="11.5" font-weight="400" fill="#66474e" text-anchor="middle" data-box="32 382.78 65.6 17">Mon</text>
+<rect x="101.6" y="352.78" width="61.6" height="27" rx="7" fill="#f9eef0" stroke="#dabec4" stroke-width="1.2"/>
+<text x="132.4" y="395.3" font-size="11.5" font-weight="400" fill="#66474e" text-anchor="middle" data-box="99.6 382.78 65.6 17">Tue</text>
+<rect x="169.2" y="352.78" width="61.6" height="27" rx="7" fill="#f9eef0" stroke="#dabec4" stroke-width="1.2"/>
+<text x="200" y="395.3" font-size="11.5" font-weight="400" fill="#66474e" text-anchor="middle" data-box="167.2 382.78 65.6 17">Wed</text>
+<rect x="236.8" y="352.78" width="61.6" height="27" rx="7" fill="#f9eef0" stroke="#dabec4" stroke-width="1.2"/>
+<text x="267.6" y="395.3" font-size="11.5" font-weight="700" fill="#2b1218" text-anchor="middle" data-box="234.8 382.78 65.6 17">Thu</text>
+<g style="animation:r1802c8k2 12.4s cubic-bezier(.22,.8,.3,1) infinite"><circle cx="267.6" cy="366.3" r="8.5" fill="#66474e"/><path d="M-3.6 0L-1 2.8L4-3" transform="translate(267.6 366.3)" fill="none" stroke="#fdf9fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="304.4" y="352.78" width="61.6" height="27" rx="7" fill="#f9eef0" stroke="#dabec4" stroke-width="1.2"/>
+<text x="335.2" y="395.3" font-size="11.5" font-weight="400" fill="#66474e" text-anchor="middle" data-box="302.4 382.78 65.6 17">Fri</text>
+<text x="38" y="432.15" font-size="12.5" font-weight="500" fill="#66474e" data-box="38 416.78 162 22">Time to undo</text>
+<text x="362" y="433.38" font-size="16" font-weight="750" fill="#66474e" text-anchor="end" data-box="200 416.78 162 22">40 min</text>
+<rect x="38" y="443.78" width="324" height="10" rx="5" fill="#f9eef0" stroke="#dabec4" stroke-width="1"/>
+<g transform="translate(38.0 443.8)"><rect width="324.0" height="10" rx="5" fill="#66474e" style="animation:r1802c8k3 12.4s cubic-bezier(.22,.8,.3,1) infinite"/></g>
+<rect x="18" y="500.78" width="364" height="344" rx="16" fill="#000" opacity=".13"/>
+<rect x="18" y="496.78" width="364" height="344" rx="16" fill="#ffffff" stroke="#dabec4" stroke-width="1.2"/>
+<rect x="36" y="496.18" width="46" height="2.4" rx="1.2" fill="#e11d48"/>
+<g style="animation:r1802c8k4 12.4s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="36" y="520.78" width="68.44" height="24" rx="12" fill="#e11d48"/>
+<text x="70.22" y="536.8" font-size="11.5" font-weight="750" fill="#ffffff" text-anchor="middle" data-box="36 520.78 68.44 24">AFTER</text>
+<text x="116.44" y="539.08" font-size="18" font-weight="700" fill="#2b1218" data-box="116.44 509.78 249.56 46">Pipeline</text>
+</g>
+<path d="M122 597.78L156 597.78" fill="none" stroke="#dabec4" stroke-width="1.8"/>
+<path d="M-7-4.5L1 0L-7 4.5" transform="translate(156 597.78) rotate(0)" fill="none" stroke="#dabec4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M244 597.78L278 597.78" fill="none" stroke="#dabec4" stroke-width="1.8"/>
+<path d="M-7-4.5L1 0L-7 4.5" transform="translate(278 597.78) rotate(0)" fill="none" stroke="#dabec4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="r1802c8x" opacity="0" style="animation:r1802c8k5 12.4s linear infinite"><path d="M0-4.5L-30 0L0 4.5Z" fill="#e11d48" opacity=".4"/><circle r="10" fill="#e11d48" opacity=".18"/><circle r="5.2" fill="#e11d48"/><circle r="2" fill="#fff"/></g>
+<g class="r1802c8x" opacity="0" style="animation:r1802c8k6 12.4s linear infinite"><path d="M0-4.5L-30 0L0 4.5Z" fill="#be123c" opacity=".4"/><circle r="10" fill="#be123c" opacity=".18"/><circle r="5.2" fill="#be123c"/><circle r="2" fill="#fff"/></g>
+<g class="r1802c8x" opacity="0" style="animation:r1802c8k7 12.4s linear infinite"><path d="M0-4.5L-30 0L0 4.5Z" fill="#e11d48" opacity=".4"/><circle r="10" fill="#e11d48" opacity=".18"/><circle r="5.2" fill="#e11d48"/><circle r="2" fill="#fff"/></g>
+<path d="M200 632.78L200 650.78" fill="none" stroke="#be123c" stroke-width="1.8" stroke-dasharray="4 5"/>
+<circle cx="200.0" cy="660.8" r="10" fill="#fdf9fa" stroke="#be123c" stroke-width="2"/><path d="M-3.4-3.4L3.4 3.4M3.4-3.4L-3.4 3.4" transform="translate(200.0 660.8)" stroke="#be123c" stroke-width="2.2" stroke-linecap="round"/>
+<text x="217" y="665.15" font-size="12.5" font-weight="600" fill="#2b1218" data-box="217 648.78 148 24">Bad version</text>
+<rect x="34" y="562.78" width="88" height="70" rx="12" fill="#f9eef0" stroke="#dabec4" stroke-width="1.2"/>
+<g transform="translate(78 589.8) scale(0.6)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-14-14V14M-14 6C-14-6 14 2 14-10" fill="none" stroke="#cf1b42" stroke-width="3"/><circle cx="-14" cy="-19" r="7" fill="#f9eef0" stroke="#cf1b42"/><circle cx="-14" cy="19" r="7" fill="#f9eef0" stroke="#cf1b42"/><circle cx="14" cy="-16" r="7" fill="#cf1b42" stroke="#cf1b42"/></g>
+<text x="78" y="623.15" font-size="12.5" font-weight="650" fill="#2b1218" text-anchor="middle" data-box="38 608.78 80 20">Merge</text>
+<rect x="156" y="562.78" width="88" height="70" rx="12" fill="#f9eef0" stroke="#dabec4" stroke-width="1.2"/>
+<g transform="translate(200 589.8) scale(0.6)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M0-27L22-19V-2C22 13 13 22 0 28C-13 22-22 13-22-2V-19Z" fill="#f9eef0" stroke="#cf1b42" stroke-width="2"/><path d="M0-27L22-19V-2C22 13 13 22 0 28Z" fill="#cf1b42" stroke="none" stroke-width="1" opacity=".2"/><path d="M-9 0L-2 7L11-8" fill="none" stroke="#cf1b42" stroke-width="3.6"/></g>
+<text x="200" y="623.15" font-size="12.5" font-weight="650" fill="#2b1218" text-anchor="middle" data-box="160 608.78 80 20">Tests</text>
+<rect x="278" y="562.78" width="88" height="70" rx="12" fill="#f9eef0" stroke="#dabec4" stroke-width="1.2"/>
+<g transform="translate(322 589.8) scale(0.6)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M0-30C12-20 14-6 10 12H-10C-14-6-12-20 0-30Z" fill="#f9eef0" stroke="#cf1b42" stroke-width="1.6"/><path d="M-11 0L-21 12V20L-10 13M11 0L21 12V20L10 13" fill="#cf1b42" stroke="#cf1b42" stroke-width="1.6" fill-opacity=".35"/><circle cx="0" cy="-9" r="5" fill="#fdf9fa" stroke="#cf1b42"/><path d="M-5 17L0 30L5 17Z" fill="#cf1b42" stroke="none" stroke-width="1.6"/></g>
+<text x="322" y="623.15" font-size="12.5" font-weight="650" fill="#2b1218" text-anchor="middle" data-box="282 608.78 80 20">Live</text>
+<text x="36" y="707.15" font-size="12.5" font-weight="500" fill="#66474e" data-box="36 692.78 166 20">Releases</text>
+<text x="364" y="707.68" font-size="14" font-weight="700" fill="#cf1b42" text-anchor="end" data-box="200 692.78 164 20">Every merge</text>
+<rect x="34" y="716.78" width="61.6" height="27" rx="7" fill="#f9eef0" stroke="#dabec4" stroke-width="1.2"/>
+<text x="64.8" y="759.3" font-size="11.5" font-weight="700" fill="#2b1218" text-anchor="middle" data-box="32 746.78 65.6 17">Mon</text>
+<g style="animation:r1802c8k8 12.4s cubic-bezier(.22,.8,.3,1) infinite"><circle cx="64.8" cy="730.3" r="8.5" fill="#e11d48"/><path d="M-3.6 0L-1 2.8L4-3" transform="translate(64.8 730.3)" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="101.6" y="716.78" width="61.6" height="27" rx="7" fill="#f9eef0" stroke="#dabec4" stroke-width="1.2"/>
+<text x="132.4" y="759.3" font-size="11.5" font-weight="700" fill="#2b1218" text-anchor="middle" data-box="99.6 746.78 65.6 17">Tue</text>
+<g style="animation:r1802c8k9 12.4s cubic-bezier(.22,.8,.3,1) infinite"><circle cx="132.4" cy="730.3" r="8.5" fill="#e11d48"/><path d="M-3.6 0L-1 2.8L4-3" transform="translate(132.4 730.3)" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="169.2" y="716.78" width="61.6" height="27" rx="7" fill="#f9eef0" stroke="#dabec4" stroke-width="1.2"/>
+<text x="200" y="759.3" font-size="11.5" font-weight="700" fill="#2b1218" text-anchor="middle" data-box="167.2 746.78 65.6 17">Wed</text>
+<g style="animation:r1802c8k10 12.4s cubic-bezier(.22,.8,.3,1) infinite"><circle cx="200.0" cy="730.3" r="8.5" fill="#e11d48"/><path d="M-3.6 0L-1 2.8L4-3" transform="translate(200.0 730.3)" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="236.8" y="716.78" width="61.6" height="27" rx="7" fill="#f9eef0" stroke="#dabec4" stroke-width="1.2"/>
+<text x="267.6" y="759.3" font-size="11.5" font-weight="700" fill="#2b1218" text-anchor="middle" data-box="234.8 746.78 65.6 17">Thu</text>
+<g style="animation:r1802c8k11 12.4s cubic-bezier(.22,.8,.3,1) infinite"><circle cx="267.6" cy="730.3" r="8.5" fill="#e11d48"/><path d="M-3.6 0L-1 2.8L4-3" transform="translate(267.6 730.3)" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="304.4" y="716.78" width="61.6" height="27" rx="7" fill="#f9eef0" stroke="#dabec4" stroke-width="1.2"/>
+<text x="335.2" y="759.3" font-size="11.5" font-weight="700" fill="#2b1218" text-anchor="middle" data-box="302.4 746.78 65.6 17">Fri</text>
+<g style="animation:r1802c8k12 12.4s cubic-bezier(.22,.8,.3,1) infinite"><circle cx="335.2" cy="730.3" r="8.5" fill="#e11d48"/><path d="M-3.6 0L-1 2.8L4-3" transform="translate(335.2 730.3)" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="38" y="796.15" font-size="12.5" font-weight="500" fill="#66474e" data-box="38 780.78 162 22">Time to undo</text>
+<text x="362" y="797.38" font-size="16" font-weight="750" fill="#cf1b42" text-anchor="end" data-box="200 780.78 162 22">2 min</text>
+<rect x="38" y="807.78" width="324" height="10" rx="5" fill="#f9eef0" stroke="#dabec4" stroke-width="1"/>
+<g transform="translate(38.0 807.8)"><rect width="16.2" height="10" rx="5" fill="#e11d48" style="animation:r1802c8k13 12.4s cubic-bezier(.22,.8,.3,1) infinite"/></g>
+<g style="animation:r1802c8k14 12.4s cubic-bezier(.22,.8,.3,1) infinite" opacity="0">
+<text x="200" y="862.65" font-size="14.5" font-weight="500" fill="#66474e" text-anchor="middle" data-box="28 845 344 44">One person, one day of the</text>
+<text x="200" y="881.5" font-size="14.5" font-weight="500" fill="#66474e" text-anchor="middle" data-box="28 845 344 44">week, a long way back</text>
+</g>
+<g style="animation:r1802c8k15 12.4s cubic-bezier(.22,.8,.3,1) infinite">
+<text x="200" y="862.65" font-size="14.5" font-weight="500" fill="#66474e" text-anchor="middle" data-box="28 845 344 44">Tests stop the bad</text>
+<text x="200" y="881.5" font-size="14.5" font-weight="500" fill="#66474e" text-anchor="middle" data-box="28 845 344 44">version, the rest goes live</text>
+</g>
+<rect x="177" y="897" width="20" height="3.4" rx="1.7" fill="#dabec4"/>
+<rect x="177" y="897" width="20" height="3.4" rx="1.7" fill="#e11d48" style="animation:r1802c8k16 12.4s cubic-bezier(.22,.8,.3,1) infinite"/>
+<rect x="203" y="897" width="20" height="3.4" rx="1.7" fill="#dabec4"/>
+<rect x="203" y="897" width="20" height="3.4" rx="1.7" fill="#e11d48" style="animation:r1802c8k15 12.4s cubic-bezier(.22,.8,.3,1) infinite"/>
+</g></svg>

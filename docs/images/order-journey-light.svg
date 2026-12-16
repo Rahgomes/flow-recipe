@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 880 629" width="880" height="629" role="img" aria-labelledby="re4d21ct re4d21cd" lang="en" data-duration="11.29" data-steps="0.7 3.93 6.89">
+<title id="re4d21ct">The journey of an online order</title><desc id="re4d21cd">From the tap on the phone to the door of the house</desc>
+<style>#re4d21c text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}#re4d21c text.re4d21cm{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}@keyframes re4d21ck0{0%{opacity:0.48}10.63%{opacity:0.48}14.18%{opacity:1}96.01%{opacity:1}100%{opacity:0.48}}@keyframes re4d21ck1{0%{opacity:0.48}14.62%{opacity:0.48}18.16%{opacity:1}96.01%{opacity:1}100%{opacity:0.48}}@keyframes re4d21ck2{0%{opacity:0;transform:translate(103px,230.5px) rotate(90deg)}29.33%{opacity:0;transform:translate(103px,230.5px) rotate(90deg)}30.39%{opacity:1;transform:translate(103px,230.5px) rotate(90deg)}34.38%{opacity:1;transform:translate(103px,253.5px) rotate(90deg)}35.79%{opacity:0;transform:translate(103px,253.5px) rotate(90deg)}100%{opacity:0;transform:translate(103px,253.5px) rotate(90deg)}}@keyframes re4d21ck3{0%{opacity:0.48}34.82%{opacity:0.48}38.36%{opacity:1}96.01%{opacity:1}100%{opacity:0.48}}@keyframes re4d21ck4{0%{opacity:0.48}39.25%{opacity:0.48}42.79%{opacity:1}96.01%{opacity:1}100%{opacity:0.48}}@keyframes re4d21ck5{0%{opacity:0.48}43.24%{opacity:0.48}46.78%{opacity:1}96.01%{opacity:1}100%{opacity:0.48}}@keyframes re4d21ck6{0%{opacity:0;transform:translate(103px,388.5px) rotate(90deg)}55.55%{opacity:0;transform:translate(103px,388.5px) rotate(90deg)}56.61%{opacity:1;transform:translate(103px,388.5px) rotate(90deg)}60.6%{opacity:1;transform:translate(103px,411.5px) rotate(90deg)}62.02%{opacity:0;transform:translate(103px,411.5px) rotate(90deg)}100%{opacity:0;transform:translate(103px,411.5px) rotate(90deg)}}@keyframes re4d21ck7{0%{opacity:0.48}61.04%{opacity:0.48}64.59%{opacity:1}96.01%{opacity:1}100%{opacity:0.48}}@keyframes re4d21ck8{0%{opacity:0.48}65.47%{opacity:0.48}69.02%{opacity:1}96.01%{opacity:1}100%{opacity:0.48}}@keyframes re4d21ck9{0%{opacity:0.48}69.46%{opacity:0.48}73%{opacity:1}96.01%{opacity:1}100%{opacity:0.48}}@keyframes re4d21ck10{0%{opacity:0}6.2%{opacity:0}8.42%{opacity:1}32.6%{opacity:1}34.82%{opacity:0}100%{opacity:0}}@keyframes re4d21ck11{0%{opacity:0}34.82%{opacity:0}37.03%{opacity:1}58.83%{opacity:1}61.04%{opacity:0}100%{opacity:0}}@keyframes re4d21ck12{0%{opacity:0}61.04%{opacity:0}63.26%{opacity:1}96.01%{opacity:1}100%{opacity:0}}@keyframes re4d21ck13{0%{opacity:0}6.2%{opacity:0}8.42%{opacity:1}96.01%{opacity:1}100%{opacity:0}}@keyframes re4d21ck14{0%{opacity:0}34.82%{opacity:0}37.03%{opacity:1}96.01%{opacity:1}100%{opacity:0}}@media (prefers-reduced-motion:reduce){#re4d21c *{animation:none!important}}#still:target *{animation:none!important}</style>
+<defs><pattern id="re4d21cg" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#bed2da" opacity=".38"/></pattern><linearGradient id="re4d21cb" x2="1" y2="1"><stop stop-color="#f9fcfd"/><stop offset="1" stop-color="#e9eaf9"/></linearGradient><radialGradient id="re4d21ch" gradientUnits="userSpaceOnUse" cx="721.6" cy="0" r="369.6"><stop stop-color="#0671a1" stop-opacity=".16"/><stop offset="1" stop-color="#0671a1" stop-opacity="0"/></radialGradient></defs>
+<g id="re4d21c"><rect x=".6" y=".6" width="878.8" height="627.8" rx="18" fill="url(#re4d21cb)" stroke="#bed2da" stroke-width="1.2"/><rect x="1" y="1" width="878" height="627" rx="17" fill="url(#re4d21cg)"/><rect x="1" y="1" width="878" height="627" rx="17" fill="url(#re4d21ch)"/>
+<path d="M103 234.51L103 252.51" fill="none" stroke="#bed2da" stroke-width="1.8"/>
+<path d="M-7-4.5L1 0L-7 4.5" transform="translate(103 252.51) rotate(90)" fill="none" stroke="#bed2da" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M103 392.51L103 410.51" fill="none" stroke="#bed2da" stroke-width="1.8"/>
+<path d="M-7-4.5L1 0L-7 4.5" transform="translate(103 410.51) rotate(90)" fill="none" stroke="#bed2da" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="28" y="52.94" font-size="27" font-weight="750" fill="#12232b" letter-spacing="-.2">The journey of an <tspan fill="#0671a1">online order</tspan></text>
+<text x="28" y="77.52" font-size="14.5" font-weight="400" fill="#475d66">From the tap on the phone to the door of the house</text>
+<rect x="28" y="100.52" width="824" height="138" rx="18" fill="#000" opacity=".13"/>
+<rect x="28" y="96.52" width="824" height="138" rx="18" fill="#ffffff" stroke="#bed2da" stroke-width="1.2"/>
+<rect x="46" y="95.92" width="46" height="2.4" rx="1.2" fill="#0671a1"/>
+<g>
+<rect x="36" y="104.52" width="134" height="122" rx="12" fill="#f9fcfd" stroke="#bed2da" stroke-width="1.2"/>
+<ellipse cx="103.0" cy="211.515" rx="40" ry="5" fill="#000" opacity=".2"/>
+<g transform="translate(103 164.5) scale(1.5)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="-16" y="-29" width="32" height="58" rx="7" fill="#eef6f9" stroke="#0671a1"/><rect x="-12" y="-24" width="24" height="46" rx="4" fill="#f9fcfd" stroke="#bed2da"/><rect x="-5" y="-27.4" width="10" height="2" rx="1" fill="#bed2da" stroke="none"/><rect x="-9" y="-20" width="18" height="12" rx="3" fill="#0671a1" stroke="none" opacity=".28"/><path d="M-8 -2h16" fill="none" stroke="#bed2da" stroke-width="2.6"/><path d="M-8 5h11" fill="none" stroke="#bed2da" stroke-width="2.6"/><rect x="-9" y="11" width="18" height="7" rx="3.5" fill="#0671a1" stroke="none"/></g>
+<text x="190" y="122.72" font-size="12" font-weight="750" fill="#0671a1" data-box="190 110.52 313 16">1 PHONE</text>
+<text x="190" y="153.21" font-size="18" font-weight="700" fill="#12232b" data-box="190 128.51 313 36.8">The order is placed</text>
+<text x="190" y="180.15" font-size="13" font-weight="400" fill="#475d66" data-box="190 167.15 313 53.36">The app sends the cart once, with a</text>
+<text x="190" y="197.05" font-size="13" font-weight="400" fill="#475d66" data-box="190 167.15 313 53.36">key that stops a double purchase.</text>
+</g>
+<g style="animation:re4d21ck0 11.29s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="527" y="115.52" width="311" height="46" rx="10" fill="#eef6f9" stroke="#bed2da" stroke-width="1.2"/>
+<rect x="527" y="124.52" width="3" height="28" rx="1.5" fill="#0671a1"/>
+<text x="541" y="132.2" font-size="11.5" font-weight="500" fill="#475d66" data-box="541 118.52 287 19.32">Request</text>
+<text x="541" y="152.89" font-size="13" font-weight="600" fill="#12232b" class="re4d21cm" data-box="541 136.84 287 23">POST /orders</text>
+</g>
+<g style="animation:re4d21ck1 11.29s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="527" y="169.51" width="311" height="46" rx="10" fill="#eef6f9" stroke="#bed2da" stroke-width="1.2"/>
+<rect x="527" y="178.51" width="3" height="28" rx="1.5" fill="#0671a1"/>
+<text x="541" y="186.2" font-size="11.5" font-weight="500" fill="#475d66" data-box="541 172.51 287 19.32">Protection</text>
+<text x="541" y="206.88" font-size="13" font-weight="600" fill="#12232b" class="re4d21cm" data-box="541 190.83 287 23">Idempotency-Key</text>
+</g>
+<rect x="28" y="258.51" width="824" height="138" rx="18" fill="#000" opacity=".13"/>
+<rect x="28" y="254.51" width="824" height="138" rx="18" fill="#ffffff" stroke="#bed2da" stroke-width="1.2"/>
+<rect x="46" y="253.91" width="46" height="2.4" rx="1.2" fill="#4253f5"/>
+<g class="re4d21cx" opacity="0" style="animation:re4d21ck2 11.29s linear infinite"><path d="M0-4.5L-30 0L0 4.5Z" fill="#4253f5" opacity=".4"/><circle r="10" fill="#4253f5" opacity=".18"/><circle r="5.2" fill="#4253f5"/><circle r="2" fill="#fff"/></g>
+<g style="animation:re4d21ck3 11.29s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="36" y="262.51" width="134" height="122" rx="12" fill="#f9fcfd" stroke="#bed2da" stroke-width="1.2"/>
+<ellipse cx="103.0" cy="369.515" rx="40" ry="5" fill="#000" opacity=".2"/>
+<g transform="translate(103 322.5) scale(1.5)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M0-28L26-15V14L0 28L-26 14V-15Z" fill="#eef6f9" stroke="#4253f5" stroke-width="1.6"/><path d="M-26-15L0-2L26-15M0-2V28" fill="none" stroke="#4253f5" stroke-width="1.6"/><path d="M-13-21.5L13-8.5V2" fill="none" stroke="#4253f5" stroke-width="3"/></g>
+<text x="190" y="280.71" font-size="12" font-weight="750" fill="#4253f5" data-box="190 268.51 313 16">2 WAREHOUSE</text>
+<text x="190" y="311.21" font-size="18" font-weight="700" fill="#12232b" data-box="190 286.51 313 36.8">The stock is reserved</text>
+<text x="190" y="338.15" font-size="13" font-weight="400" fill="#475d66" data-box="190 325.15 313 53.36">The item leaves the shelf for this</text>
+<text x="190" y="355.05" font-size="13" font-weight="400" fill="#475d66" data-box="190 325.15 313 53.36">order before anyone packs it.</text>
+</g>
+<g style="animation:re4d21ck4 11.29s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="527" y="273.51" width="311" height="46" rx="10" fill="#eef6f9" stroke="#bed2da" stroke-width="1.2"/>
+<rect x="527" y="282.51" width="3" height="28" rx="1.5" fill="#4253f5"/>
+<text x="541" y="290.2" font-size="11.5" font-weight="500" fill="#475d66" data-box="541 276.51 287 19.32">Event</text>
+<text x="541" y="310.88" font-size="13" font-weight="600" fill="#12232b" class="re4d21cm" data-box="541 294.83 287 23">stock.reserved</text>
+</g>
+<g style="animation:re4d21ck5 11.29s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="527" y="327.51" width="311" height="46" rx="10" fill="#eef6f9" stroke="#bed2da" stroke-width="1.2"/>
+<rect x="527" y="336.51" width="3" height="28" rx="1.5" fill="#4253f5"/>
+<text x="541" y="344.2" font-size="11.5" font-weight="500" fill="#475d66" data-box="541 330.51 287 19.32">Expires in</text>
+<text x="541" y="364.88" font-size="13" font-weight="600" fill="#12232b" class="re4d21cm" data-box="541 348.83 287 23">15 min</text>
+</g>
+<rect x="28" y="416.51" width="824" height="138" rx="18" fill="#000" opacity=".13"/>
+<rect x="28" y="412.51" width="824" height="138" rx="18" fill="#ffffff" stroke="#bed2da" stroke-width="1.2"/>
+<rect x="46" y="411.91" width="46" height="2.4" rx="1.2" fill="#147739"/>
+<g class="re4d21cx" opacity="0" style="animation:re4d21ck6 11.29s linear infinite"><path d="M0-4.5L-30 0L0 4.5Z" fill="#147739" opacity=".4"/><circle r="10" fill="#147739" opacity=".18"/><circle r="5.2" fill="#147739"/><circle r="2" fill="#fff"/></g>
+<g style="animation:re4d21ck7 11.29s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="36" y="420.51" width="134" height="122" rx="12" fill="#f9fcfd" stroke="#bed2da" stroke-width="1.2"/>
+<ellipse cx="103.0" cy="527.515" rx="40" ry="5" fill="#000" opacity=".2"/>
+<g transform="translate(103 480.5) scale(1.5)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="-30" y="-16" width="34" height="30" rx="4" fill="#eef6f9" stroke="#147739"/><path d="M4-7H18L28 4V14H4Z" fill="#147739" stroke="#147739" stroke-width="1.6" fill-opacity=".3"/><circle cx="-17" cy="17" r="6" fill="#f9fcfd" stroke="#147739"/><circle cx="16" cy="17" r="6" fill="#f9fcfd" stroke="#147739"/><path d="M-23 -6h18" fill="none" stroke="#bed2da" stroke-width="2.6"/><path d="M-23 1h12" fill="none" stroke="#bed2da" stroke-width="2.6"/></g>
+<text x="190" y="438.71" font-size="12" font-weight="750" fill="#147739" data-box="190 426.51 313 16">3 DELIVERY</text>
+<text x="190" y="469.21" font-size="18" font-weight="700" fill="#12232b" data-box="190 444.51 313 36.8">The truck leaves</text>
+<text x="190" y="496.15" font-size="13" font-weight="400" fill="#475d66" data-box="190 483.15 313 53.36">Each scan on the route becomes</text>
+<text x="190" y="513.05" font-size="13" font-weight="400" fill="#475d66" data-box="190 483.15 313 53.36">a message for the person waiting.</text>
+</g>
+<g style="animation:re4d21ck8 11.29s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="527" y="431.51" width="311" height="46" rx="10" fill="#eef6f9" stroke="#bed2da" stroke-width="1.2"/>
+<rect x="527" y="440.51" width="3" height="28" rx="1.5" fill="#147739"/>
+<text x="541" y="448.2" font-size="11.5" font-weight="500" fill="#475d66" data-box="541 434.51 287 19.32">Event</text>
+<text x="541" y="468.88" font-size="13" font-weight="600" fill="#12232b" class="re4d21cm" data-box="541 452.83 287 23">parcel.scanned</text>
+</g>
+<g style="animation:re4d21ck9 11.29s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="527" y="485.51" width="311" height="46" rx="10" fill="#eef6f9" stroke="#bed2da" stroke-width="1.2"/>
+<rect x="527" y="494.51" width="3" height="28" rx="1.5" fill="#147739"/>
+<text x="541" y="502.2" font-size="11.5" font-weight="500" fill="#475d66" data-box="541 488.51 287 19.32">Channel</text>
+<text x="541" y="522.88" font-size="13" font-weight="600" fill="#12232b" class="re4d21cm" data-box="541 506.83 287 23">push + email</text>
+</g>
+<g style="animation:re4d21ck10 11.29s cubic-bezier(.22,.8,.3,1) infinite" opacity="0">
+<text x="440" y="582.08" font-size="14.5" font-weight="500" fill="#475d66" text-anchor="middle" data-box="28 555 824 44">One tap, one order, even on a bad connection</text>
+</g>
+<g style="animation:re4d21ck11 11.29s cubic-bezier(.22,.8,.3,1) infinite" opacity="0">
+<text x="440" y="582.08" font-size="14.5" font-weight="500" fill="#475d66" text-anchor="middle" data-box="28 555 824 44">The item is held while the payment clears</text>
+</g>
+<g style="animation:re4d21ck12 11.29s cubic-bezier(.22,.8,.3,1) infinite">
+<text x="440" y="582.08" font-size="14.5" font-weight="500" fill="#475d66" text-anchor="middle" data-box="28 555 824 44">The person follows everything without asking</text>
+</g>
+<rect x="404" y="607" width="20" height="3.4" rx="1.7" fill="#bed2da"/>
+<rect x="404" y="607" width="20" height="3.4" rx="1.7" fill="#0671a1" style="animation:re4d21ck13 11.29s cubic-bezier(.22,.8,.3,1) infinite"/>
+<rect x="430" y="607" width="20" height="3.4" rx="1.7" fill="#bed2da"/>
+<rect x="430" y="607" width="20" height="3.4" rx="1.7" fill="#0671a1" style="animation:re4d21ck14 11.29s cubic-bezier(.22,.8,.3,1) infinite"/>
+<rect x="456" y="607" width="20" height="3.4" rx="1.7" fill="#bed2da"/>
+<rect x="456" y="607" width="20" height="3.4" rx="1.7" fill="#0671a1" style="animation:re4d21ck12 11.29s cubic-bezier(.22,.8,.3,1) infinite"/>
+</g></svg>

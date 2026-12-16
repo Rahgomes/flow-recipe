@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 880 340" width="880" height="340" role="img" aria-labelledby="rc5006bt rc5006bd" lang="en" data-duration="9" data-steps="">
+<title id="rc5006bt">Flow Recipe</title><desc id="rc5006bd">Flow Recipe: a short scene file becomes an animated SVG for READMEs and sites, a phone version, and MP4 or GIF.</desc>
+<style>#rc5006b text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}#rc5006b text.rc5006bm{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}@keyframes rc5006bk0{0%{opacity:0.48}5.56%{opacity:0.48}10%{opacity:1}95%{opacity:1}100%{opacity:0.48}}@keyframes rc5006bk1{0%{opacity:0.48}11.67%{opacity:0.48}16.11%{opacity:1}95%{opacity:1}100%{opacity:0.48}}@keyframes rc5006bk2{0%{opacity:0.48}17.78%{opacity:0.48}22.22%{opacity:1}95%{opacity:1}100%{opacity:0.48}}@keyframes rc5006bk3{0%{opacity:0.48}23.89%{opacity:0.48}28.33%{opacity:1}95%{opacity:1}100%{opacity:0.48}}@keyframes rc5006bk4{0%{stroke-dashoffset:1}30%{stroke-dashoffset:1}37.78%{stroke-dashoffset:0;opacity:1}95%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}@keyframes rc5006bk5{0%{opacity:0;transform:translate(536px,170px) rotate(0deg)}28.67%{opacity:0;transform:translate(536px,170px) rotate(0deg)}30%{opacity:1;transform:translate(536px,170px) rotate(0deg)}31.58%{opacity:1;transform:translate(566px,170px) rotate(0deg)}32.02%{opacity:1;transform:translate(566px,170px) rotate(-90deg)}36.2%{opacity:1;transform:translate(566px,82px) rotate(-90deg)}36.65%{opacity:1;transform:translate(566px,82px) rotate(0deg)}37.78%{opacity:1;transform:translate(596px,82px) rotate(0deg)}39.56%{opacity:0;transform:translate(596px,82px) rotate(0deg)}100%{opacity:0;transform:translate(596px,82px) rotate(0deg)}}@keyframes rc5006bk6{0%{opacity:0.48}37.78%{opacity:0.48}42.22%{opacity:1}95%{opacity:1}100%{opacity:0.48}}@keyframes rc5006bk7{0%{opacity:0}37.56%{opacity:0}39.78%{opacity:1}48.89%{opacity:0}100%{opacity:0}}@keyframes rc5006bk8{0%{stroke-dashoffset:1}42.22%{stroke-dashoffset:1}50%{stroke-dashoffset:0;opacity:1}95%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}@keyframes rc5006bk9{0%{opacity:0;transform:translate(536px,170px) rotate(0deg)}40.89%{opacity:0;transform:translate(536px,170px) rotate(0deg)}42.22%{opacity:1;transform:translate(536px,170px) rotate(0deg)}50%{opacity:1;transform:translate(596px,170px) rotate(0deg)}51.78%{opacity:0;transform:translate(596px,170px) rotate(0deg)}100%{opacity:0;transform:translate(596px,170px) rotate(0deg)}}@keyframes rc5006bk10{0%{opacity:0.48}50%{opacity:0.48}54.44%{opacity:1}95%{opacity:1}100%{opacity:0.48}}@keyframes rc5006bk11{0%{opacity:0}49.78%{opacity:0}52%{opacity:1}61.11%{opacity:0}100%{opacity:0}}@keyframes rc5006bk12{0%{stroke-dashoffset:1}54.44%{stroke-dashoffset:1}62.22%{stroke-dashoffset:0;opacity:1}95%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}@keyframes rc5006bk13{0%{opacity:0;transform:translate(536px,170px) rotate(0deg)}53.11%{opacity:0;transform:translate(536px,170px) rotate(0deg)}54.44%{opacity:1;transform:translate(536px,170px) rotate(0deg)}56.02%{opacity:1;transform:translate(566px,170px) rotate(0deg)}56.47%{opacity:1;transform:translate(566px,170px) rotate(90deg)}60.65%{opacity:1;transform:translate(566px,258px) rotate(90deg)}61.09%{opacity:1;transform:translate(566px,258px) rotate(0deg)}62.22%{opacity:1;transform:translate(596px,258px) rotate(0deg)}64%{opacity:0;transform:translate(596px,258px) rotate(0deg)}100%{opacity:0;transform:translate(596px,258px) rotate(0deg)}}@keyframes rc5006bk14{0%{opacity:0.48}62.22%{opacity:0.48}66.67%{opacity:1}95%{opacity:1}100%{opacity:0.48}}@keyframes rc5006bk15{0%{opacity:0}62%{opacity:0}64.22%{opacity:1}73.33%{opacity:0}100%{opacity:0}}@media (prefers-reduced-motion:reduce){#rc5006b *{animation:none!important}}#still:target *{animation:none!important}</style>
+<defs><pattern id="rc5006bg" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#4b455f" opacity=".38"/></pattern><linearGradient id="rc5006bb" x2="1" y2="1"><stop stop-color="#0c0a12"/><stop offset="1" stop-color="#131c20"/></linearGradient><radialGradient id="rc5006bh" gradientUnits="userSpaceOnUse" cx="721.6" cy="0" r="369.6"><stop stop-color="#a78bfa" stop-opacity=".16"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient></defs>
+<g id="rc5006b"><rect x=".6" y=".6" width="878.8" height="338.8" rx="18" fill="url(#rc5006bb)" stroke="#4b455f" stroke-width="1.2"/><rect x="1" y="1" width="878" height="338" rx="17" fill="url(#rc5006bg)"/><rect x="1" y="1" width="878" height="338" rx="17" fill="url(#rc5006bh)"/>
+<path d="M536 170L556 170Q566 170 566 160L566 92Q566 82 576 82L596 82" fill="none" stroke="#4b455f" stroke-width="1.8"/>
+<path d="M-7-4.5L1 0L-7 4.5" transform="translate(596 82) rotate(0)" fill="none" stroke="#4b455f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M536 170L556 170Q566 170 566 160L566 92Q566 82 576 82L596 82" pathLength="1" stroke-dasharray="1 1.1" fill="none" stroke="#a78bfa" stroke-width="2.4" style="animation:rc5006bk4 9s linear infinite"/>
+<path d="M536 170L596 170" fill="none" stroke="#4b455f" stroke-width="1.8"/>
+<path d="M-7-4.5L1 0L-7 4.5" transform="translate(596 170) rotate(0)" fill="none" stroke="#4b455f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M536 170L596 170" pathLength="1" stroke-dasharray="1 1.1" fill="none" stroke="#a78bfa" stroke-width="2.4" style="animation:rc5006bk8 9s linear infinite"/>
+<path d="M536 170L556 170Q566 170 566 180L566 248Q566 258 576 258L596 258" fill="none" stroke="#4b455f" stroke-width="1.8"/>
+<path d="M-7-4.5L1 0L-7 4.5" transform="translate(596 258) rotate(0)" fill="none" stroke="#4b455f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M536 170L556 170Q566 170 566 180L566 248Q566 258 576 258L596 258" pathLength="1" stroke-dasharray="1 1.1" fill="none" stroke="#a78bfa" stroke-width="2.4" style="animation:rc5006bk12 9s linear infinite"/>
+<g class="rc5006bx" opacity="0" style="animation:rc5006bk5 9s linear infinite"><path d="M0-4.5L-30 0L0 4.5Z" fill="#a78bfa" opacity=".4"/><circle r="10" fill="#a78bfa" opacity=".18"/><circle r="5.2" fill="#a78bfa"/><circle r="2" fill="#fff"/></g>
+<g class="rc5006bx" opacity="0" style="animation:rc5006bk9 9s linear infinite"><path d="M0-4.5L-30 0L0 4.5Z" fill="#a78bfa" opacity=".4"/><circle r="10" fill="#a78bfa" opacity=".18"/><circle r="5.2" fill="#a78bfa"/><circle r="2" fill="#fff"/></g>
+<g class="rc5006bx" opacity="0" style="animation:rc5006bk13 9s linear infinite"><path d="M0-4.5L-30 0L0 4.5Z" fill="#a78bfa" opacity=".4"/><circle r="10" fill="#a78bfa" opacity=".18"/><circle r="5.2" fill="#a78bfa"/><circle r="2" fill="#fff"/></g>
+<text x="34" y="92" font-size="54" font-weight="800" fill="#f6f5fa" letter-spacing="-1.5">Flow</text>
+<text x="34" y="148" font-size="54" font-weight="800" fill="#a78bfa" letter-spacing="-1.5">Recipe</text>
+<text x="34" y="187" font-size="17" font-weight="500" fill="#bbb8c7" data-box="34 170 236 66">Animated explainers,</text>
+<text x="34" y="209.1" font-size="17" font-weight="500" fill="#bbb8c7" data-box="34 170 236 66">made by your AI agent</text>
+<rect x="33.97" y="257" width="47.06" height="22" rx="11" fill="#2a2636" stroke="#4b455f" stroke-width="1.2"/>
+<text x="57.5" y="272.02" font-size="11.5" font-weight="600" fill="#f6f5fa" text-anchor="middle" data-box="33.97 257 47.06 22">SVG</text>
+<rect x="91.79" y="257" width="41.41" height="22" rx="11" fill="#2a2636" stroke="#4b455f" stroke-width="1.2"/>
+<text x="112.5" y="272.02" font-size="11.5" font-weight="600" fill="#f6f5fa" text-anchor="middle" data-box="91.79 257 41.41 22">GIF</text>
+<rect x="143.7" y="257" width="47.6" height="22" rx="11" fill="#2a2636" stroke="#4b455f" stroke-width="1.2"/>
+<text x="167.5" y="272.02" font-size="11.5" font-weight="600" fill="#f6f5fa" text-anchor="middle" data-box="143.7 257 47.6 22">MP4</text>
+<rect x="300" y="60" width="236" height="228" rx="18" fill="#000" opacity=".13"/>
+<rect x="300" y="56" width="236" height="228" rx="18" fill="#1d1a26" stroke="#4b455f" stroke-width="1.2"/>
+<rect x="318" y="55.4" width="46" height="2.4" rx="1.2" fill="#a78bfa"/>
+<g transform="translate(330 88) scale(0.6)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-20-28H8L20-16V28H-20Z" fill="#2a2636" stroke="#a78bfa" stroke-width="1.6"/><path d="M8-28V-16H20" fill="#a78bfa" stroke="#a78bfa" stroke-width="1.6" fill-opacity=".35"/><path d="M-12 -8h16" fill="none" stroke="#4b455f" stroke-width="2.6"/><path d="M-12 0h24" fill="none" stroke="#4b455f" stroke-width="2.6"/><path d="M-12 8h24" fill="none" stroke="#4b455f" stroke-width="2.6"/><path d="M-12 16h14" fill="none" stroke="#4b455f" stroke-width="2.6"/></g>
+<text x="356" y="93.25" font-size="15" font-weight="700" fill="#f6f5fa" class="rc5006bm" data-box="356 74 160 28">scene.json</text>
+<g style="animation:rc5006bk0 9s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="314" y="116" width="208" height="31" rx="8" fill="#2a2636"/>
+<text x="325" y="135.88" font-size="12.5" font-weight="600" fill="#38bdf8" class="rc5006bm" data-box="325 116 72 31">"kind"</text>
+<text x="398" y="135.88" font-size="12.5" font-weight="600" fill="#f6f5fa" class="rc5006bm" data-box="398 116 118 31">"flow"</text>
+</g>
+<g style="animation:rc5006bk1 9s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="314" y="154" width="208" height="31" rx="8" fill="#2a2636"/>
+<text x="325" y="173.88" font-size="12.5" font-weight="600" fill="#38bdf8" class="rc5006bm" data-box="325 154 72 31">"title"</text>
+<text x="398" y="173.88" font-size="12.5" font-weight="600" fill="#f6f5fa" class="rc5006bm" data-box="398 154 118 31">"Click Buy"</text>
+</g>
+<g style="animation:rc5006bk2 9s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="314" y="192" width="208" height="31" rx="8" fill="#2a2636"/>
+<text x="325" y="211.88" font-size="12.5" font-weight="600" fill="#38bdf8" class="rc5006bm" data-box="325 192 72 31">"nodes"</text>
+<text x="398" y="211.88" font-size="12.5" font-weight="600" fill="#f6f5fa" class="rc5006bm" data-box="398 192 118 31">[ ... ]</text>
+</g>
+<g style="animation:rc5006bk3 9s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="314" y="230" width="208" height="31" rx="8" fill="#2a2636"/>
+<text x="325" y="249.88" font-size="12.5" font-weight="600" fill="#38bdf8" class="rc5006bm" data-box="325 230 72 31">"steps"</text>
+<text x="398" y="249.88" font-size="12.5" font-weight="600" fill="#f6f5fa" class="rc5006bm" data-box="398 230 118 31">[ ... ]</text>
+</g>
+<rect x="596" y="44" width="250" height="76" rx="14" fill="#0c0a12"/>
+<g style="animation:rc5006bk6 9s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="596" y="48" width="250" height="76" rx="14" fill="#000" opacity=".13"/>
+<rect x="596" y="44" width="250" height="76" rx="14" fill="#1d1a26" stroke="#4b455f" stroke-width="1.2"/>
+<g transform="translate(634 82) scale(0.84)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="-28" y="-23" width="56" height="46" rx="6" fill="#2a2636" stroke="#38bdf8"/><path d="M-28-11H28" fill="none" stroke="#38bdf8" stroke-width="1.6"/><circle cx="-21" cy="-17" r="2" fill="#fb7185" stroke="none"/><circle cx="-14" cy="-17" r="2" fill="#fbbf24" stroke="none"/><circle cx="-7" cy="-17" r="2" fill="#4ade80" stroke="none"/><rect x="-22" y="-5" width="20" height="22" rx="3" fill="#38bdf8" stroke="none" opacity=".28"/><path d="M4 -2h18" fill="none" stroke="#4b455f" stroke-width="2.6"/><path d="M4 5h12" fill="none" stroke="#4b455f" stroke-width="2.6"/><path d="M4 12h16" fill="none" stroke="#4b455f" stroke-width="2.6"/></g>
+<text x="674" y="74.25" font-size="15" font-weight="700" fill="#f6f5fa" data-box="674 57 164 24">README and site</text>
+<text x="674" y="97.38" font-size="12.5" font-weight="400" fill="#bbb8c7" data-box="674 83 164 20">SVG, dark + light</text>
+</g>
+<rect class="rc5006bx" x="593" y="41" width="256" height="82" rx="17" fill="none" stroke="#a78bfa" stroke-width="2.2" opacity="0" style="animation:rc5006bk7 9s cubic-bezier(.22,.8,.3,1) infinite"/>
+<rect x="596" y="132" width="250" height="76" rx="14" fill="#0c0a12"/>
+<g style="animation:rc5006bk10 9s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="596" y="136" width="250" height="76" rx="14" fill="#000" opacity=".13"/>
+<rect x="596" y="132" width="250" height="76" rx="14" fill="#1d1a26" stroke="#4b455f" stroke-width="1.2"/>
+<g transform="translate(634 170) scale(0.84)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="-16" y="-29" width="32" height="58" rx="7" fill="#2a2636" stroke="#38bdf8"/><rect x="-12" y="-24" width="24" height="46" rx="4" fill="#0c0a12" stroke="#4b455f"/><rect x="-5" y="-27.4" width="10" height="2" rx="1" fill="#4b455f" stroke="none"/><rect x="-9" y="-20" width="18" height="12" rx="3" fill="#38bdf8" stroke="none" opacity=".28"/><path d="M-8 -2h16" fill="none" stroke="#4b455f" stroke-width="2.6"/><path d="M-8 5h11" fill="none" stroke="#4b455f" stroke-width="2.6"/><rect x="-9" y="11" width="18" height="7" rx="3.5" fill="#38bdf8" stroke="none"/></g>
+<text x="674" y="162.25" font-size="15" font-weight="700" fill="#f6f5fa" data-box="674 145 164 24">Phone</text>
+<text x="674" y="185.38" font-size="12.5" font-weight="400" fill="#bbb8c7" data-box="674 171 164 20">redrawn, not shrunk</text>
+</g>
+<rect class="rc5006bx" x="593" y="129" width="256" height="82" rx="17" fill="none" stroke="#a78bfa" stroke-width="2.2" opacity="0" style="animation:rc5006bk11 9s cubic-bezier(.22,.8,.3,1) infinite"/>
+<rect x="596" y="220" width="250" height="76" rx="14" fill="#0c0a12"/>
+<g style="animation:rc5006bk14 9s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="596" y="224" width="250" height="76" rx="14" fill="#000" opacity=".13"/>
+<rect x="596" y="220" width="250" height="76" rx="14" fill="#1d1a26" stroke="#4b455f" stroke-width="1.2"/>
+<g transform="translate(634 258) scale(0.84)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="-28" y="-21" width="56" height="42" rx="8" fill="#2a2636" stroke="#38bdf8"/><path d="M-7-10L11 0L-7 10Z" fill="#38bdf8" stroke="#38bdf8" stroke-width="2"/></g>
+<text x="674" y="250.25" font-size="15" font-weight="700" fill="#f6f5fa" data-box="674 233 164 24">Slides and posts</text>
+<text x="674" y="273.38" font-size="12.5" font-weight="400" fill="#bbb8c7" data-box="674 259 164 20">MP4, GIF, WebP</text>
+</g>
+<rect class="rc5006bx" x="593" y="217" width="256" height="82" rx="17" fill="none" stroke="#a78bfa" stroke-width="2.2" opacity="0" style="animation:rc5006bk15 9s cubic-bezier(.22,.8,.3,1) infinite"/>
+</g></svg>

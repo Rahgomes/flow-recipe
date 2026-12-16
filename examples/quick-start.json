@@ -1,0 +1,39 @@
+{
+  "kind": "terminal",
+  "title": "Your first scene in one minute",
+  "highlight": "one minute",
+  "theme": "ocean",
+  "window": "flow-recipe",
+  "formats": [
+    "wide",
+    "tall"
+  ],
+  "lines": [
+    {
+      "cmd": "gh repo clone Rahgomes/flow-recipe",
+      "out": [
+        {
+          "text": "ready, nothing to install",
+          "tone": "ok"
+        }
+      ]
+    },
+    {
+      "cmd": "python3 recipe.py build login.json",
+      "out": [
+        "login-dark.svg",
+        "login-light.svg"
+      ]
+    },
+    {
+      "cmd": "python3 recipe.py review *.svg",
+      "out": [
+        {
+          "text": "ok  0 problems",
+          "tone": "ok"
+        }
+      ]
+    }
+  ],
+  "subtitle": "Plain Python builds the SVG. A browser is only needed to review and export"
+}

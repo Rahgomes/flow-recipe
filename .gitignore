@@ -1,0 +1,8 @@
+LOCAL.md
+LOCAL-*.txt
+__pycache__/
+*.pyc
+node_modules/
+flow-recipe-out/
+contact-sheet.png
+.DS_Store

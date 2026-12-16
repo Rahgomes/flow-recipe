@@ -1,0 +1,12 @@
+name: Idea
+description: A new object, kind, format or example
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: What would you like to explain with a scene?
+      description: The real case, not only the feature.
+    validations: { required: true }
+  - type: textarea
+    attributes:
+      label: How do you do it today?

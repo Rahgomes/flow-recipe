@@ -1,0 +1,45 @@
+{
+  "kind": "compare",
+  "title": "The same page, with and without cache",
+  "highlight": "with and without cache",
+  "subtitle": "Illustrative numbers for a product page opened by a returning visitor",
+  "theme": "forest",
+  "formats": [
+    "wide",
+    "tall"
+  ],
+  "sides": [
+    {
+      "title": "Without cache",
+      "object": "database",
+      "tone": "warn",
+      "items": [
+        "Every visit runs 12 queries",
+        "The database repeats the same work",
+        "Traffic peaks reach the disk"
+      ],
+      "measure": {
+        "label": "Time to answer",
+        "value": "820 ms",
+        "amount": 820
+      },
+      "say": "Without cache, each visit pays the full price"
+    },
+    {
+      "title": "With cache",
+      "object": "cache",
+      "tone": "ok",
+      "items": [
+        "The first visit stores the result",
+        "The next ones read from memory",
+        "The database rests during peaks"
+      ],
+      "measure": {
+        "label": "Time to answer",
+        "value": "45 ms",
+        "amount": 45
+      },
+      "say": "With cache, only the first visit waits"
+    }
+  ]
+}

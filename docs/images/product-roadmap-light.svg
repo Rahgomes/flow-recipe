@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 880 347" width="880" height="347" role="img" aria-labelledby="r65233at r65233ad" lang="en" data-duration="8.6" data-steps="0.7 2.2 3.7 5.2">
+<title id="r65233at">From idea to ten thousand users</title><desc id="r65233ad">A fictional product, one milestone per quarter</desc>
+<style>#r65233a text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}#r65233a text.r65233am{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}@keyframes r65233ak0{0%{opacity:0.48}8.14%{opacity:0.48}12.79%{opacity:1}94.77%{opacity:1}100%{opacity:0.48}}@keyframes r65233ak1{0%{stroke-dashoffset:1}19.19%{stroke-dashoffset:1}25.58%{stroke-dashoffset:0;opacity:1}94.77%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}@keyframes r65233ak2{0%{opacity:0.48}25.58%{opacity:0.48}30.23%{opacity:1}94.77%{opacity:1}100%{opacity:0.48}}@keyframes r65233ak3{0%{stroke-dashoffset:1}36.63%{stroke-dashoffset:1}43.02%{stroke-dashoffset:0;opacity:1}94.77%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}@keyframes r65233ak4{0%{opacity:0.48}43.02%{opacity:0.48}47.67%{opacity:1}94.77%{opacity:1}100%{opacity:0.48}}@keyframes r65233ak5{0%{stroke-dashoffset:1}54.07%{stroke-dashoffset:1}60.47%{stroke-dashoffset:0;opacity:1}94.77%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}@keyframes r65233ak6{0%{opacity:0.48}60.47%{opacity:0.48}65.12%{opacity:1}94.77%{opacity:1}100%{opacity:0.48}}@media (prefers-reduced-motion:reduce){#r65233a *{animation:none!important}}#still:target *{animation:none!important}</style>
+<defs><pattern id="r65233ag" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#dacbbe" opacity=".38"/></pattern><linearGradient id="r65233ab" x2="1" y2="1"><stop stop-color="#fdfbf9"/><stop offset="1" stop-color="#f9e9eb"/></linearGradient><radialGradient id="r65233ah" gradientUnits="userSpaceOnUse" cx="721.6" cy="0" r="369.6"><stop stop-color="#aa4e03" stop-opacity=".16"/><stop offset="1" stop-color="#aa4e03" stop-opacity="0"/></radialGradient></defs>
+<g id="r65233a"><rect x=".6" y=".6" width="878.8" height="345.8" rx="18" fill="url(#r65233ab)" stroke="#dacbbe" stroke-width="1.2"/><rect x="1" y="1" width="878" height="345" rx="17" fill="url(#r65233ag)"/><rect x="1" y="1" width="878" height="345" rx="17" fill="url(#r65233ah)"/>
+<path d="M125.8 138.5L754.2 138.5" stroke="#dacbbe" stroke-width="4" stroke-linecap="round"/>
+<path d="M125.75 138.51L335.25 138.51" pathLength="1" stroke-dasharray="1 1.1" fill="none" stroke="#aa4e03" stroke-width="2.4" style="animation:r65233ak1 8.6s linear infinite"/>
+<path d="M335.25 138.51L544.75 138.51" pathLength="1" stroke-dasharray="1 1.1" fill="none" stroke="#aa4e03" stroke-width="2.4" style="animation:r65233ak3 8.6s linear infinite"/>
+<path d="M544.75 138.51L754.25 138.51" pathLength="1" stroke-dasharray="1 1.1" fill="none" stroke="#aa4e03" stroke-width="2.4" style="animation:r65233ak5 8.6s linear infinite"/>
+<text x="28" y="52.94" font-size="27" font-weight="750" fill="#2b1d12" letter-spacing="-.2">From idea to <tspan fill="#aa4e03">ten thousand users</tspan></text>
+<text x="28" y="77.52" font-size="14.5" font-weight="400" fill="#665547">A fictional product, one milestone per quarter</text>
+<circle cx="125.8" cy="138.5" r="9" fill="#fdfbf9" stroke="#dacbbe" stroke-width="2"/>
+<g style="animation:r65233ak0 8.6s cubic-bezier(.22,.8,.3,1) infinite">
+<circle cx="125.8" cy="138.5" r="9" fill="#fdfbf9" stroke="#aa4e03" stroke-width="3"/><circle cx="125.8" cy="138.5" r="3.6" fill="#aa4e03"/>
+<text x="125.75" y="116.06" font-size="13" font-weight="700" fill="#aa4e03" text-anchor="middle" data-box="28 100.52 195.5 22">Q1</text>
+<rect x="28" y="164.51" width="195.5" height="162" rx="14" fill="#000" opacity=".13"/>
+<rect x="28" y="160.51" width="195.5" height="162" rx="14" fill="#ffffff" stroke="#dacbbe" stroke-width="1.2"/>
+<g transform="translate(125.8 194.5) scale(0.72)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="-17" cy="-8" r="8" fill="#f9f3ee" stroke="#dacbbe"/><path d="M-31 20C-31 8-25 4-17 4S-3 8-3 20Z" fill="#f9f3ee" stroke="#dacbbe" stroke-width="1.6"/><circle cx="17" cy="-8" r="8" fill="#f9f3ee" stroke="#dacbbe"/><path d="M3 20C3 8 9 4 17 4S31 8 31 20Z" fill="#f9f3ee" stroke="#dacbbe" stroke-width="1.6"/><circle cx="0" cy="-12" r="10" fill="#f9f3ee" stroke="#aa4e03"/><path d="M-17 26C-17 9-10 3 0 3S17 9 17 26Z" fill="#f9f3ee" stroke="#aa4e03" stroke-width="1.6"/></g>
+<text x="125.75" y="242.41" font-size="14" font-weight="700" fill="#2b1d12" text-anchor="middle" data-box="36 218.51 179.5 38">Interviews</text>
+<text x="125.75" y="270.51" font-size="12" font-weight="400" fill="#665547" text-anchor="middle" data-box="37 258.51 177.5 60">30 conversations</text>
+<text x="125.75" y="286.12" font-size="12" font-weight="400" fill="#665547" text-anchor="middle" data-box="37 258.51 177.5 60">before any code</text>
+</g>
+<circle cx="335.2" cy="138.5" r="9" fill="#fdfbf9" stroke="#dacbbe" stroke-width="2"/>
+<g style="animation:r65233ak2 8.6s cubic-bezier(.22,.8,.3,1) infinite">
+<circle cx="335.2" cy="138.5" r="9" fill="#fdfbf9" stroke="#aa4e03" stroke-width="3"/><circle cx="335.2" cy="138.5" r="3.6" fill="#aa4e03"/>
+<text x="335.25" y="116.06" font-size="13" font-weight="700" fill="#aa4e03" text-anchor="middle" data-box="237.5 100.52 195.5 22">Q2</text>
+<rect x="237.5" y="164.51" width="195.5" height="162" rx="14" fill="#000" opacity=".13"/>
+<rect x="237.5" y="160.51" width="195.5" height="162" rx="14" fill="#ffffff" stroke="#dacbbe" stroke-width="1.2"/>
+<g transform="translate(335.2 194.5) scale(0.72)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="-28" y="-23" width="56" height="46" rx="6" fill="#f9f3ee" stroke="#aa4e03"/><path d="M-12-9L-20 0L-12 9M12-9L20 0L12 9M4-12L-4 12" fill="none" stroke="#aa4e03" stroke-width="3"/></g>
+<text x="335.25" y="242.41" font-size="14" font-weight="700" fill="#2b1d12" text-anchor="middle" data-box="245.5 218.51 179.5 38">First version</text>
+<text x="335.25" y="270.51" font-size="12" font-weight="400" fill="#665547" text-anchor="middle" data-box="246.5 258.51 177.5 60">One journey, done well</text>
+</g>
+<circle cx="544.8" cy="138.5" r="9" fill="#fdfbf9" stroke="#dacbbe" stroke-width="2"/>
+<g style="animation:r65233ak4 8.6s cubic-bezier(.22,.8,.3,1) infinite">
+<circle cx="544.8" cy="138.5" r="9" fill="#fdfbf9" stroke="#aa4e03" stroke-width="3"/><circle cx="544.8" cy="138.5" r="3.6" fill="#aa4e03"/>
+<text x="544.75" y="116.06" font-size="13" font-weight="700" fill="#aa4e03" text-anchor="middle" data-box="447 100.52 195.5 22">Q3</text>
+<rect x="447" y="164.51" width="195.5" height="162" rx="14" fill="#000" opacity=".13"/>
+<rect x="447" y="160.51" width="195.5" height="162" rx="14" fill="#ffffff" stroke="#dacbbe" stroke-width="1.2"/>
+<g transform="translate(544.8 194.5) scale(0.72)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-20 15C-14 9-16-2-14-9C-12-19-6-23 0-23S12-19 14-9C16-2 14 9 20 15Z" fill="#f9f3ee" stroke="#aa4e03" stroke-width="1.6"/><path d="M-6 20C-5 26 5 26 6 20" fill="none" stroke="#aa4e03" stroke-width="2.6"/><circle cx="14" cy="-17" r="7" fill="#d50c2f" stroke="none"/></g>
+<text x="544.75" y="242.41" font-size="14" font-weight="700" fill="#2b1d12" text-anchor="middle" data-box="455 218.51 179.5 38">Private beta</text>
+<text x="544.75" y="270.51" font-size="12" font-weight="400" fill="#665547" text-anchor="middle" data-box="456 258.51 177.5 60">200 people and a</text>
+<text x="544.75" y="286.12" font-size="12" font-weight="400" fill="#665547" text-anchor="middle" data-box="456 258.51 177.5 60">feedback button</text>
+</g>
+<circle cx="754.2" cy="138.5" r="9" fill="#fdfbf9" stroke="#dacbbe" stroke-width="2"/>
+<g style="animation:r65233ak6 8.6s cubic-bezier(.22,.8,.3,1) infinite">
+<circle cx="754.2" cy="138.5" r="9" fill="#fdfbf9" stroke="#147739" stroke-width="3"/><circle cx="754.2" cy="138.5" r="3.6" fill="#147739"/>
+<text x="754.25" y="116.06" font-size="13" font-weight="700" fill="#147739" text-anchor="middle" data-box="656.5 100.52 195.5 22">Q4</text>
+<rect x="656.5" y="164.51" width="195.5" height="162" rx="14" fill="#000" opacity=".13"/>
+<rect x="656.5" y="160.51" width="195.5" height="162" rx="14" fill="#ffffff" stroke="#dacbbe" stroke-width="1.2"/>
+<g transform="translate(754.2 194.5) scale(0.72)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M0-30C12-20 14-6 10 12H-10C-14-6-12-20 0-30Z" fill="#f9f3ee" stroke="#147739" stroke-width="1.6"/><path d="M-11 0L-21 12V20L-10 13M11 0L21 12V20L10 13" fill="#147739" stroke="#147739" stroke-width="1.6" fill-opacity=".35"/><circle cx="0" cy="-9" r="5" fill="#fdfbf9" stroke="#147739"/><path d="M-5 17L0 30L5 17Z" fill="#d50c2f" stroke="none" stroke-width="1.6"/></g>
+<text x="754.25" y="242.41" font-size="14" font-weight="700" fill="#2b1d12" text-anchor="middle" data-box="664.5 218.51 179.5 38">Launch</text>
+<text x="754.25" y="270.51" font-size="12" font-weight="400" fill="#665547" text-anchor="middle" data-box="665.5 258.51 177.5 60">Open to everyone</text>
+<text x="754.25" y="286.12" font-size="12" font-weight="400" fill="#665547" text-anchor="middle" data-box="665.5 258.51 177.5 60">in three languages</text>
+</g>
+</g></svg>

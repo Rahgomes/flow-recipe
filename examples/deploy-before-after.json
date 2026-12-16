@@ -1,0 +1,21 @@
+{
+  "kind": "compare",
+  "title": "From manual releases to a pipeline",
+  "highlight": "pipeline",
+  "subtitle": "An illustrative team, before and after automating its releases",
+  "alt": "Before: one person types 14 commands, releases happen on Thursdays and undoing one takes 40 minutes. After: merges pass tests and go live every day, bad versions stop at the tests, and undoing takes 2 minutes",
+  "theme": "#e11d48",
+  "formats": ["wide", "tall"],
+  "sides": [
+    {"tag": "Before", "title": "By hand", "say": "One person, one day of the week, a long way back",
+     "visual": [
+       {"terminal": true, "count": 14, "window": "ssh", "note": "14 commands"},
+       {"track": ["Mon", "Tue", "Wed", "Thu", "Fri"], "on": [3], "label": "Releases", "value": "Thursdays only"}],
+     "measure": {"label": "Time to undo", "value": "40 min", "amount": 40}},
+    {"tag": "After", "title": "Pipeline", "say": "Tests stop the bad version, the rest goes live",
+     "visual": [
+       {"pipeline": [{"label": "Merge", "object": "branch"}, {"label": "Tests", "object": "shield"}, {"label": "Live", "object": "rocket"}], "blocked": {"at": 1, "label": "Bad version"}},
+       {"track": ["Mon", "Tue", "Wed", "Thu", "Fri"], "on": [0, 1, 2, 3, 4], "label": "Releases", "value": "Every merge"}],
+     "measure": {"label": "Time to undo", "value": "2 min", "amount": 2}}
+  ]
+}

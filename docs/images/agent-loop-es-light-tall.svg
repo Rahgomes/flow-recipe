@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 400 714" width="400" height="714" role="img" aria-labelledby="r64d788t r64d788d" lang="es" data-duration="9.4" data-steps="0.7 2.4 4.1 5.8">
+<title id="r64d788t">Cómo trabaja un agente de IA</title><desc id="r64d788d">Repite cuatro movimientos hasta llegar al objetivo</desc>
+<style>#r64d788 text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}#r64d788 text.r64d788m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}@keyframes r64d788k0{0%{transform:rotate(0deg);opacity:1}17.55%{transform:rotate(0deg);opacity:1}25.53%{transform:rotate(90deg);opacity:1}35.64%{transform:rotate(90deg);opacity:1}43.62%{transform:rotate(180deg);opacity:1}53.72%{transform:rotate(180deg);opacity:1}61.7%{transform:rotate(270deg);opacity:1}71.81%{transform:rotate(270deg);opacity:1}79.79%{transform:rotate(360deg);opacity:1}100%{transform:rotate(360deg);opacity:1}}@keyframes r64d788k1{0%{opacity:0}7.23%{opacity:0}9.36%{opacity:1}18.09%{opacity:0}100%{opacity:0}}@keyframes r64d788k2{0%{opacity:0.48}25.53%{opacity:0.48}29.79%{opacity:1}95.21%{opacity:1}100%{opacity:0.48}}@keyframes r64d788k3{0%{opacity:0}25.32%{opacity:0}27.45%{opacity:1}36.17%{opacity:0}100%{opacity:0}}@keyframes r64d788k4{0%{opacity:0.48}43.62%{opacity:0.48}47.87%{opacity:1}95.21%{opacity:1}100%{opacity:0.48}}@keyframes r64d788k5{0%{opacity:0}43.4%{opacity:0}45.53%{opacity:1}54.26%{opacity:0}100%{opacity:0}}@keyframes r64d788k6{0%{opacity:0.48}61.7%{opacity:0.48}65.96%{opacity:1}95.21%{opacity:1}100%{opacity:0.48}}@keyframes r64d788k7{0%{opacity:0}61.49%{opacity:0}63.62%{opacity:1}72.34%{opacity:0}100%{opacity:0}}@media (prefers-reduced-motion:reduce){#r64d788 *{animation:none!important}}#still:target *{animation:none!important}</style>
+<defs><pattern id="r64d788g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#c5beda" opacity=".38"/></pattern><linearGradient id="r64d788b" x2="1" y2="1"><stop stop-color="#faf9fd"/><stop offset="1" stop-color="#f9e9f1"/></linearGradient><radialGradient id="r64d788h" gradientUnits="userSpaceOnUse" cx="328" cy="0" r="168"><stop stop-color="#7347f7" stop-opacity=".16"/><stop offset="1" stop-color="#7347f7" stop-opacity="0"/></radialGradient></defs>
+<g id="r64d788"><rect x=".6" y=".6" width="398.8" height="712.8" rx="18" fill="url(#r64d788b)" stroke="#c5beda" stroke-width="1.2"/><rect x="1" y="1" width="398" height="712" rx="17" fill="url(#r64d788g)"/><rect x="1" y="1" width="398" height="712" rx="17" fill="url(#r64d788h)"/>
+<circle cx="200.0" cy="272.2" r="118" fill="none" stroke="#c5beda" stroke-width="2.4" stroke-dasharray="3 7"/>
+<circle cx="200.0" cy="272.2" r="74" fill="#ffffff" stroke="#c5beda" opacity=".8"/>
+<g transform="translate(200.0 272.2)"><g class="r64d788x" opacity="0" style="animation:r64d788k0 9.4s ease-in-out infinite"><path d="M-26-114.5Q-12-121 0-123V-113Q-12-119 -26-114.5Z" fill="#7347f7" opacity=".45"/><circle cy="-118" r="10" fill="#7347f7" opacity=".2"/><circle cy="-118" r="5.4" fill="#7347f7"/></g></g>
+<text x="18" y="46.84" font-size="22" font-weight="750" fill="#19122b" letter-spacing="-.2">Cómo trabaja</text>
+<text x="18" y="73.68" font-size="22" font-weight="750" fill="#19122b" letter-spacing="-.2">un <tspan fill="#7347f7">agente de IA</tspan></text>
+<text x="18" y="96.23" font-size="13" font-weight="400" fill="#4f4766">Repite cuatro movimientos hasta llegar al objetivo</text>
+<text x="200" y="267.43" font-size="16" font-weight="700" fill="#19122b" text-anchor="middle" data-box="144 232.23 112 80">Hasta</text>
+<text x="200" y="288.23" font-size="16" font-weight="700" fill="#19122b" text-anchor="middle" data-box="144 232.23 112 80">terminar</text>
+<rect x="169" y="123.23" width="62" height="62" rx="18" fill="#faf9fd"/>
+<g>
+<rect x="169" y="127.23" width="62" height="62" rx="18" fill="#000" opacity=".13"/>
+<rect x="169" y="123.23" width="62" height="62" rx="18" fill="#ffffff" stroke="#c5beda" stroke-width="1.2"/>
+<g transform="translate(200 154.2) scale(0.72)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="-5" cy="-5" r="18" fill="#f1eef9" stroke="#7347f7"/><circle cx="-5" cy="-5" r="12" fill="#faf9fd" stroke="none"/><path d="M9 9L25 25" fill="none" stroke="#7347f7" stroke-width="6"/><path d="M-11-8C-9-12-5-13-2-12" fill="none" stroke="#7347f7" stroke-width="2"/></g>
+</g>
+<rect class="r64d788x" x="166" y="120.23" width="68" height="68" rx="21" fill="none" stroke="#7347f7" stroke-width="2.2" opacity="0" style="animation:r64d788k1 9.4s cubic-bezier(.22,.8,.3,1) infinite"/>
+<g>
+<rect x="18" y="446.23" width="364" height="54" rx="12" fill="#ffffff" stroke="#c5beda" stroke-width="1.2"/>
+<circle cx="42.0" cy="473.2" r="12" fill="#7347f7"/>
+<text x="42" y="477.78" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle" data-box="30 461.23 24 24">1</text>
+<text x="66" y="466.88" font-size="14.5" font-weight="700" fill="#19122b" data-box="66 448.23 304 23">Leer</text>
+<text x="66" y="484.23" font-size="12" font-weight="400" fill="#4f4766" data-box="66 472.23 304 26">Reúne los archivos y mensajes que importan</text>
+</g>
+<rect x="287" y="241.23" width="62" height="62" rx="18" fill="#faf9fd"/>
+<g style="animation:r64d788k2 9.4s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="287" y="245.23" width="62" height="62" rx="18" fill="#000" opacity=".13"/>
+<rect x="287" y="241.23" width="62" height="62" rx="18" fill="#ffffff" stroke="#c5beda" stroke-width="1.2"/>
+<g transform="translate(318 272.2) scale(0.72)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-9 13C-9 5-19 1-19-10C-19-21-10-28 0-28S19-21 19-10C19 1 9 5 9 13Z" fill="#f1eef9" stroke="#7347f7" stroke-width="1.6"/><path d="M-6-8L0-2L6-8M0-2V13" fill="none" stroke="#7347f7" stroke-width="2"/><path d="M-8 18H8M-5 24H5" fill="none" stroke="#7347f7" stroke-width="2.8"/></g>
+</g>
+<rect class="r64d788x" x="284" y="238.23" width="68" height="68" rx="21" fill="none" stroke="#7347f7" stroke-width="2.2" opacity="0" style="animation:r64d788k3 9.4s cubic-bezier(.22,.8,.3,1) infinite"/>
+<g style="animation:r64d788k2 9.4s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="18" y="508.23" width="364" height="54" rx="12" fill="#ffffff" stroke="#c5beda" stroke-width="1.2"/>
+<circle cx="42.0" cy="535.2" r="12" fill="#7347f7"/>
+<text x="42" y="539.78" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle" data-box="30 523.23 24 24">2</text>
+<text x="66" y="528.88" font-size="14.5" font-weight="700" fill="#19122b" data-box="66 510.23 304 23">Decidir</text>
+<text x="66" y="546.23" font-size="12" font-weight="400" fill="#4f4766" data-box="66 534.23 304 26">Elige el próximo paso, uno solo</text>
+</g>
+<rect x="169" y="359.23" width="62" height="62" rx="18" fill="#faf9fd"/>
+<g style="animation:r64d788k4 9.4s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="169" y="363.23" width="62" height="62" rx="18" fill="#000" opacity=".13"/>
+<rect x="169" y="359.23" width="62" height="62" rx="18" fill="#ffffff" stroke="#c5beda" stroke-width="1.2"/>
+<g transform="translate(200 390.2) scale(0.72)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="-5" y="-28" width="10" height="13" rx="3" fill="#f1eef9" stroke="#7347f7" transform="rotate(0)"/><rect x="-5" y="-28" width="10" height="13" rx="3" fill="#f1eef9" stroke="#7347f7" transform="rotate(45)"/><rect x="-5" y="-28" width="10" height="13" rx="3" fill="#f1eef9" stroke="#7347f7" transform="rotate(90)"/><rect x="-5" y="-28" width="10" height="13" rx="3" fill="#f1eef9" stroke="#7347f7" transform="rotate(135)"/><rect x="-5" y="-28" width="10" height="13" rx="3" fill="#f1eef9" stroke="#7347f7" transform="rotate(180)"/><rect x="-5" y="-28" width="10" height="13" rx="3" fill="#f1eef9" stroke="#7347f7" transform="rotate(225)"/><rect x="-5" y="-28" width="10" height="13" rx="3" fill="#f1eef9" stroke="#7347f7" transform="rotate(270)"/><rect x="-5" y="-28" width="10" height="13" rx="3" fill="#f1eef9" stroke="#7347f7" transform="rotate(315)"/><circle cx="0" cy="0" r="19" fill="#f1eef9" stroke="#7347f7"/><circle cx="0" cy="0" r="8" fill="#7347f7" stroke="none"/></g>
+</g>
+<rect class="r64d788x" x="166" y="356.23" width="68" height="68" rx="21" fill="none" stroke="#7347f7" stroke-width="2.2" opacity="0" style="animation:r64d788k5 9.4s cubic-bezier(.22,.8,.3,1) infinite"/>
+<g style="animation:r64d788k4 9.4s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="18" y="570.23" width="364" height="54" rx="12" fill="#ffffff" stroke="#c5beda" stroke-width="1.2"/>
+<circle cx="42.0" cy="597.2" r="12" fill="#7347f7"/>
+<text x="42" y="601.78" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle" data-box="30 585.23 24 24">3</text>
+<text x="66" y="590.88" font-size="14.5" font-weight="700" fill="#19122b" data-box="66 572.23 304 23">Actuar</text>
+<text x="66" y="608.23" font-size="12" font-weight="400" fill="#4f4766" data-box="66 596.23 304 26">Usa una herramienta: edita, busca, ejecuta</text>
+</g>
+<rect x="51" y="241.23" width="62" height="62" rx="18" fill="#faf9fd"/>
+<g style="animation:r64d788k6 9.4s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="51" y="245.23" width="62" height="62" rx="18" fill="#000" opacity=".13"/>
+<rect x="51" y="241.23" width="62" height="62" rx="18" fill="#ffffff" stroke="#c5beda" stroke-width="1.2"/>
+<g transform="translate(82 272.2) scale(0.72)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M0-27L22-19V-2C22 13 13 22 0 28C-13 22-22 13-22-2V-19Z" fill="#f1eef9" stroke="#7347f7" stroke-width="2"/><path d="M0-27L22-19V-2C22 13 13 22 0 28Z" fill="#7347f7" stroke="none" stroke-width="1" opacity=".2"/><path d="M-9 0L-2 7L11-8" fill="none" stroke="#7347f7" stroke-width="3.6"/></g>
+</g>
+<rect class="r64d788x" x="48" y="238.23" width="68" height="68" rx="21" fill="none" stroke="#7347f7" stroke-width="2.2" opacity="0" style="animation:r64d788k7 9.4s cubic-bezier(.22,.8,.3,1) infinite"/>
+<g style="animation:r64d788k6 9.4s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="18" y="632.23" width="364" height="54" rx="12" fill="#ffffff" stroke="#c5beda" stroke-width="1.2"/>
+<circle cx="42.0" cy="659.2" r="12" fill="#7347f7"/>
+<text x="42" y="663.78" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle" data-box="30 647.23 24 24">4</text>
+<text x="66" y="652.88" font-size="14.5" font-weight="700" fill="#19122b" data-box="66 634.23 304 23">Comprobar</text>
+<text x="66" y="670.23" font-size="12" font-weight="400" fill="#4f4766" data-box="66 658.23 304 26">Compara el resultado con el objetivo</text>
+</g>
+</g></svg>

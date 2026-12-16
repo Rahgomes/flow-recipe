@@ -1,0 +1,71 @@
+{
+  "kind": "sequence",
+  "title": "How a login survives an expired token",
+  "highlight": "expired token",
+  "subtitle": "The app renews the session without asking for the password again",
+  "theme": "violet",
+  "formats": [
+    "wide",
+    "tall"
+  ],
+  "actors": [
+    {
+      "id": "app",
+      "label": "App",
+      "object": "phone"
+    },
+    {
+      "id": "api",
+      "label": "API",
+      "object": "server"
+    },
+    {
+      "id": "auth",
+      "label": "Auth",
+      "object": "shield"
+    }
+  ],
+  "messages": [
+    {
+      "from": "app",
+      "to": "api",
+      "text": "GET /orders",
+      "say": "The app asks for data with the token it has"
+    },
+    {
+      "from": "api",
+      "to": "app",
+      "text": "401 expired",
+      "tone": "bad",
+      "mark": "bad",
+      "say": "The token lived 15 minutes and is over"
+    },
+    {
+      "from": "app",
+      "to": "auth",
+      "text": "refresh token",
+      "say": "The app trades the long-lived key for a new token"
+    },
+    {
+      "from": "auth",
+      "to": "app",
+      "text": "new token",
+      "tone": "ok",
+      "dashed": true
+    },
+    {
+      "from": "app",
+      "to": "api",
+      "text": "GET /orders",
+      "say": "The same request goes out again, now with a valid token"
+    },
+    {
+      "from": "api",
+      "to": "app",
+      "text": "200 OK",
+      "tone": "ok",
+      "mark": "ok",
+      "say": "The person never noticed"
+    }
+  ]
+}

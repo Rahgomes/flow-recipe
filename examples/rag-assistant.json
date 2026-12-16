@@ -1,0 +1,122 @@
+{
+  "kind": "flow",
+  "title": "How an assistant answers from your documents",
+  "highlight": "your documents",
+  "subtitle": "Retrieval first, then the model writes",
+  "theme": "violet",
+  "formats": [
+    "wide",
+    "tall"
+  ],
+  "nodes": [
+    {
+      "id": "docs",
+      "label": "Documents",
+      "object": "document"
+    },
+    {
+      "id": "split",
+      "label": "Split and index",
+      "object": "gear"
+    },
+    {
+      "id": "store",
+      "label": "Vector store",
+      "object": "database"
+    },
+    {
+      "id": "user",
+      "label": "Question",
+      "object": "person"
+    },
+    {
+      "id": "search",
+      "label": "Search",
+      "object": "search"
+    },
+    {
+      "id": "model",
+      "label": "Model",
+      "object": "chip"
+    },
+    {
+      "id": "answer",
+      "label": "Answer",
+      "note": "with sources",
+      "object": "envelope"
+    }
+  ],
+  "edges": [
+    [
+      "docs",
+      "split"
+    ],
+    [
+      "split",
+      "store"
+    ],
+    [
+      "store",
+      "search",
+      "top 5"
+    ],
+    [
+      "user",
+      "search"
+    ],
+    [
+      "search",
+      "model"
+    ],
+    [
+      "model",
+      "answer"
+    ]
+  ],
+  "groups": [
+    {
+      "label": "Runs once per document",
+      "nodes": [
+        "docs",
+        "split",
+        "store"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "path": [
+        "docs",
+        "split",
+        "store"
+      ],
+      "say": "Documents are split and indexed before any question"
+    },
+    {
+      "path": [
+        "user",
+        "search"
+      ],
+      "say": "The question becomes a search"
+    },
+    {
+      "path": [
+        "store",
+        "search",
+        "model"
+      ],
+      "say": "Only the five best passages reach the model"
+    },
+    {
+      "path": [
+        "model",
+        "answer"
+      ],
+      "tone": "ok",
+      "mark": {
+        "answer": "ok"
+      },
+      "say": "The answer cites where each fact came from"
+    }
+  ]
+}

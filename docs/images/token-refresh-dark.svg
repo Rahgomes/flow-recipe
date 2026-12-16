@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 880 545" width="880" height="545" role="img" aria-labelledby="r407542t r407542d" lang="en" data-duration="19.56" data-steps="0.7 4.2 7.16 10.66 12.01 15.78">
+<title id="r407542t">How a login survives an expired token</title><desc id="r407542d">The app renews the session without asking for the password again</desc>
+<style>#r407542 text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}#r407542 text.r407542m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}@keyframes r407542k0{0%{opacity:0.48}3.58%{opacity:0.48}5.62%{opacity:1}97.7%{opacity:1}100%{opacity:0.48}}@keyframes r407542k1{0%{opacity:0;transform:translate(116px,228.5px) rotate(0deg)}2.97%{opacity:0;transform:translate(116px,228.5px) rotate(0deg)}3.58%{opacity:1;transform:translate(116px,228.5px) rotate(0deg)}7.41%{opacity:1;transform:translate(437px,228.5px) rotate(0deg)}8.23%{opacity:0;transform:translate(437px,228.5px) rotate(0deg)}100%{opacity:0;transform:translate(437px,228.5px) rotate(0deg)}}@keyframes r407542k2{0%{opacity:0.48}21.47%{opacity:0.48}23.52%{opacity:1}97.7%{opacity:1}100%{opacity:0.48}}@keyframes r407542k3{0%{opacity:0;transform:translate(437px,270.5px) rotate(180deg)}20.86%{opacity:0;transform:translate(437px,270.5px) rotate(180deg)}21.47%{opacity:1;transform:translate(437px,270.5px) rotate(180deg)}25.31%{opacity:1;transform:translate(116px,270.5px) rotate(180deg)}26.12%{opacity:0;transform:translate(116px,270.5px) rotate(180deg)}100%{opacity:0;transform:translate(116px,270.5px) rotate(180deg)}}@keyframes r407542k4{0%{opacity:0}25.56%{opacity:0}26.84%{opacity:1}97.7%{opacity:1}100%{opacity:0}}@keyframes r407542k5{0%{opacity:0.48}36.61%{opacity:0.48}38.65%{opacity:1}97.7%{opacity:1}100%{opacity:0.48}}@keyframes r407542k6{0%{opacity:0;transform:translate(116px,312.5px) rotate(0deg)}35.99%{opacity:0;transform:translate(116px,312.5px) rotate(0deg)}36.61%{opacity:1;transform:translate(116px,312.5px) rotate(0deg)}40.44%{opacity:1;transform:translate(764px,312.5px) rotate(0deg)}41.26%{opacity:0;transform:translate(764px,312.5px) rotate(0deg)}100%{opacity:0;transform:translate(764px,312.5px) rotate(0deg)}}@keyframes r407542k7{0%{opacity:0.48}54.5%{opacity:0.48}56.54%{opacity:1}97.7%{opacity:1}100%{opacity:0.48}}@keyframes r407542k8{0%{opacity:0;transform:translate(764px,354.5px) rotate(180deg)}53.89%{opacity:0;transform:translate(764px,354.5px) rotate(180deg)}54.5%{opacity:1;transform:translate(764px,354.5px) rotate(180deg)}58.33%{opacity:1;transform:translate(116px,354.5px) rotate(180deg)}59.15%{opacity:0;transform:translate(116px,354.5px) rotate(180deg)}100%{opacity:0;transform:translate(116px,354.5px) rotate(180deg)}}@keyframes r407542k9{0%{opacity:0.48}61.4%{opacity:0.48}63.45%{opacity:1}97.7%{opacity:1}100%{opacity:0.48}}@keyframes r407542k10{0%{opacity:0;transform:translate(116px,396.5px) rotate(0deg)}60.79%{opacity:0;transform:translate(116px,396.5px) rotate(0deg)}61.4%{opacity:1;transform:translate(116px,396.5px) rotate(0deg)}65.24%{opacity:1;transform:translate(437px,396.5px) rotate(0deg)}66.05%{opacity:0;transform:translate(437px,396.5px) rotate(0deg)}100%{opacity:0;transform:translate(437px,396.5px) rotate(0deg)}}@keyframes r407542k11{0%{opacity:0.48}80.67%{opacity:0.48}82.72%{opacity:1}97.7%{opacity:1}100%{opacity:0.48}}@keyframes r407542k12{0%{opacity:0;transform:translate(437px,438.5px) rotate(180deg)}80.06%{opacity:0;transform:translate(437px,438.5px) rotate(180deg)}80.67%{opacity:1;transform:translate(437px,438.5px) rotate(180deg)}84.51%{opacity:1;transform:translate(116px,438.5px) rotate(180deg)}85.33%{opacity:0;transform:translate(116px,438.5px) rotate(180deg)}100%{opacity:0;transform:translate(116px,438.5px) rotate(180deg)}}@keyframes r407542k13{0%{opacity:0}84.76%{opacity:0}86.04%{opacity:1}97.7%{opacity:1}100%{opacity:0}}@keyframes r407542k14{0%{opacity:0}3.58%{opacity:0}4.86%{opacity:1}20.19%{opacity:1}21.47%{opacity:0}100%{opacity:0}}@keyframes r407542k15{0%{opacity:0}21.47%{opacity:0}22.75%{opacity:1}35.33%{opacity:1}36.61%{opacity:0}100%{opacity:0}}@keyframes r407542k16{0%{opacity:0}36.61%{opacity:0}37.88%{opacity:1}60.12%{opacity:1}61.4%{opacity:0}100%{opacity:0}}@keyframes r407542k17{0%{opacity:0}61.4%{opacity:0}62.68%{opacity:1}79.4%{opacity:1}80.67%{opacity:0}100%{opacity:0}}@keyframes r407542k18{0%{opacity:0}80.67%{opacity:0}81.95%{opacity:1}97.7%{opacity:1}100%{opacity:0}}@keyframes r407542k19{0%{opacity:0}3.58%{opacity:0}4.86%{opacity:1}97.7%{opacity:1}100%{opacity:0}}@keyframes r407542k20{0%{opacity:0}21.47%{opacity:0}22.75%{opacity:1}97.7%{opacity:1}100%{opacity:0}}@keyframes r407542k21{0%{opacity:0}36.61%{opacity:0}37.88%{opacity:1}97.7%{opacity:1}100%{opacity:0}}@keyframes r407542k22{0%{opacity:0}54.5%{opacity:0}55.78%{opacity:1}97.7%{opacity:1}100%{opacity:0}}@keyframes r407542k23{0%{opacity:0}61.4%{opacity:0}62.68%{opacity:1}97.7%{opacity:1}100%{opacity:0}}@media (prefers-reduced-motion:reduce){#r407542 *{animation:none!important}}#still:target *{animation:none!important}</style>
+<defs><pattern id="r407542g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#4b455f" opacity=".38"/></pattern><linearGradient id="r407542b" x2="1" y2="1"><stop stop-color="#0c0a12"/><stop offset="1" stop-color="#20131a"/></linearGradient><radialGradient id="r407542h" gradientUnits="userSpaceOnUse" cx="721.6" cy="0" r="369.6"><stop stop-color="#a78bfa" stop-opacity=".16"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient></defs>
+<g id="r407542"><rect x=".6" y=".6" width="878.8" height="543.8" rx="18" fill="url(#r407542b)" stroke="#4b455f" stroke-width="1.2"/><rect x="1" y="1" width="878" height="543" rx="17" fill="url(#r407542g)"/><rect x="1" y="1" width="878" height="543" rx="17" fill="url(#r407542h)"/>
+<path d="M113.0 180.515V450.5" stroke="#4b455f" stroke-width="1.6" stroke-dasharray="3 6"/>
+<path d="M440.0 180.515V450.5" stroke="#4b455f" stroke-width="1.6" stroke-dasharray="3 6"/>
+<path d="M767.0 180.515V450.5" stroke="#4b455f" stroke-width="1.6" stroke-dasharray="3 6"/>
+<text x="28" y="52.94" font-size="27" font-weight="750" fill="#f6f5fa" letter-spacing="-.2">How a login survives an <tspan fill="#a78bfa">expired token</tspan></text>
+<text x="28" y="77.52" font-size="14.5" font-weight="400" fill="#bbb8c7">The app renews the session without asking for the password again</text>
+<rect x="28" y="100.52" width="170" height="84" rx="14" fill="#000" opacity=".13"/>
+<rect x="28" y="96.52" width="170" height="84" rx="14" fill="#1d1a26" stroke="#4b455f" stroke-width="1.2"/>
+<g transform="translate(113 128.5) scale(0.72)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="-16" y="-29" width="32" height="58" rx="7" fill="#2a2636" stroke="#a78bfa"/><rect x="-12" y="-24" width="24" height="46" rx="4" fill="#0c0a12" stroke="#4b455f"/><rect x="-5" y="-27.4" width="10" height="2" rx="1" fill="#4b455f" stroke="none"/><rect x="-9" y="-20" width="18" height="12" rx="3" fill="#a78bfa" stroke="none" opacity=".28"/><path d="M-8 -2h16" fill="none" stroke="#4b455f" stroke-width="2.6"/><path d="M-8 5h11" fill="none" stroke="#4b455f" stroke-width="2.6"/><rect x="-9" y="11" width="18" height="7" rx="3.5" fill="#a78bfa" stroke="none"/></g>
+<text x="113" y="170.24" font-size="13.5" font-weight="650" fill="#f6f5fa" text-anchor="middle" data-box="34 154.51 158 22">App</text>
+<rect x="355" y="100.52" width="170" height="84" rx="14" fill="#000" opacity=".13"/>
+<rect x="355" y="96.52" width="170" height="84" rx="14" fill="#1d1a26" stroke="#4b455f" stroke-width="1.2"/>
+<g transform="translate(440 128.5) scale(0.72)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="-25" y="-27" width="50" height="16" rx="4" fill="#2a2636" stroke="#a78bfa"/><circle cx="-17" cy="-19" r="2.4" fill="#4ade80" stroke="none"/><circle cx="-10" cy="-19" r="2.4" fill="#a78bfa" stroke="none"/><path d="M2 -21h16M2 -16.5h16" fill="none" stroke="#4b455f" stroke-width="2"/><rect x="-25" y="-8" width="50" height="16" rx="4" fill="#2a2636" stroke="#a78bfa"/><circle cx="-17" cy="0" r="2.4" fill="#4ade80" stroke="none"/><circle cx="-10" cy="0" r="2.4" fill="#a78bfa" stroke="none"/><path d="M2 -2h16M2 2.5h16" fill="none" stroke="#4b455f" stroke-width="2"/><rect x="-25" y="11" width="50" height="16" rx="4" fill="#2a2636" stroke="#a78bfa"/><circle cx="-17" cy="19" r="2.4" fill="#4ade80" stroke="none"/><circle cx="-10" cy="19" r="2.4" fill="#a78bfa" stroke="none"/><path d="M2 17h16M2 21.5h16" fill="none" stroke="#4b455f" stroke-width="2"/></g>
+<text x="440" y="170.24" font-size="13.5" font-weight="650" fill="#f6f5fa" text-anchor="middle" data-box="361 154.51 158 22">API</text>
+<rect x="682" y="100.52" width="170" height="84" rx="14" fill="#000" opacity=".13"/>
+<rect x="682" y="96.52" width="170" height="84" rx="14" fill="#1d1a26" stroke="#4b455f" stroke-width="1.2"/>
+<g transform="translate(767 128.5) scale(0.72)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M0-27L22-19V-2C22 13 13 22 0 28C-13 22-22 13-22-2V-19Z" fill="#2a2636" stroke="#a78bfa" stroke-width="2"/><path d="M0-27L22-19V-2C22 13 13 22 0 28Z" fill="#a78bfa" stroke="none" stroke-width="1" opacity=".2"/><path d="M-9 0L-2 7L11-8" fill="none" stroke="#a78bfa" stroke-width="3.6"/></g>
+<text x="767" y="170.24" font-size="13.5" font-weight="650" fill="#f6f5fa" text-anchor="middle" data-box="688 154.51 158 22">Auth</text>
+<g style="animation:r407542k0 19.56s cubic-bezier(.22,.8,.3,1) infinite">
+<path d="M116 228.51L437 228.51" fill="none" stroke="#a78bfa" stroke-width="1.8"/>
+<path d="M-7-4.5L1 0L-7 4.5" transform="translate(437 228.51) rotate(0)" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="226.62" y="205.51" width="99.75" height="18" rx="5" fill="#0c0a12" opacity=".86"/>
+<text x="276.5" y="218.89" font-size="12.5" font-weight="600" fill="#f6f5fa" text-anchor="middle" data-box="122 205.51 309 18">GET /orders</text>
+</g>
+<g class="r407542x" opacity="0" style="animation:r407542k1 19.56s linear infinite"><path d="M0-4.5L-30 0L0 4.5Z" fill="#a78bfa" opacity=".4"/><circle r="10" fill="#a78bfa" opacity=".18"/><circle r="5.2" fill="#a78bfa"/><circle r="2" fill="#fff"/></g>
+<g style="animation:r407542k2 19.56s cubic-bezier(.22,.8,.3,1) infinite">
+<path d="M437 270.51L116 270.51" fill="none" stroke="#fb7185" stroke-width="1.8"/>
+<path d="M-7-4.5L1 0L-7 4.5" transform="translate(116 270.51) rotate(180)" fill="none" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="228.82" y="247.51" width="95.36" height="18" rx="5" fill="#0c0a12" opacity=".86"/>
+<text x="276.5" y="260.89" font-size="12.5" font-weight="600" fill="#f6f5fa" text-anchor="middle" data-box="122 247.51 309 18">401 expired</text>
+</g>
+<g class="r407542x" opacity="0" style="animation:r407542k3 19.56s linear infinite"><path d="M0-4.5L-30 0L0 4.5Z" fill="#fb7185" opacity=".4"/><circle r="10" fill="#fb7185" opacity=".18"/><circle r="5.2" fill="#fb7185"/><circle r="2" fill="#fff"/></g>
+<g transform="translate(99 270.51)"><g style="animation:r407542k4 19.56s cubic-bezier(.22,.8,.3,1) infinite"><circle r="10" fill="#0c0a12" stroke="#fb7185" stroke-width="2"/><path d="M-3.4-3.4L3.4 3.4M3.4-3.4L-3.4 3.4" fill="none" stroke="#fb7185" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g style="animation:r407542k5 19.56s cubic-bezier(.22,.8,.3,1) infinite">
+<path d="M116 312.51L764 312.51" fill="none" stroke="#a78bfa" stroke-width="1.8"/>
+<path d="M-7-4.5L1 0L-7 4.5" transform="translate(764 312.51) rotate(0)" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="386.18" y="289.51" width="107.65" height="18" rx="5" fill="#0c0a12" opacity=".86"/>
+<text x="440" y="302.89" font-size="12.5" font-weight="600" fill="#f6f5fa" text-anchor="middle" data-box="122 289.51 636 18">refresh token</text>
+</g>
+<g class="r407542x" opacity="0" style="animation:r407542k6 19.56s linear infinite"><path d="M0-4.5L-30 0L0 4.5Z" fill="#a78bfa" opacity=".4"/><circle r="10" fill="#a78bfa" opacity=".18"/><circle r="5.2" fill="#a78bfa"/><circle r="2" fill="#fff"/></g>
+<g style="animation:r407542k7 19.56s cubic-bezier(.22,.8,.3,1) infinite">
+<path d="M764 354.51L116 354.51" fill="none" stroke="#4ade80" stroke-width="1.8" stroke-dasharray="4 5"/>
+<path d="M-7-4.5L1 0L-7 4.5" transform="translate(116 354.51) rotate(180)" fill="none" stroke="#4ade80" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="396.41" y="331.51" width="87.17" height="18" rx="5" fill="#0c0a12" opacity=".86"/>
+<text x="440" y="344.89" font-size="12.5" font-weight="600" fill="#f6f5fa" text-anchor="middle" data-box="122 331.51 636 18">new token</text>
+</g>
+<g class="r407542x" opacity="0" style="animation:r407542k8 19.56s linear infinite"><path d="M0-4.5L-30 0L0 4.5Z" fill="#4ade80" opacity=".4"/><circle r="10" fill="#4ade80" opacity=".18"/><circle r="5.2" fill="#4ade80"/><circle r="2" fill="#fff"/></g>
+<g style="animation:r407542k9 19.56s cubic-bezier(.22,.8,.3,1) infinite">
+<path d="M116 396.51L437 396.51" fill="none" stroke="#a78bfa" stroke-width="1.8"/>
+<path d="M-7-4.5L1 0L-7 4.5" transform="translate(437 396.51) rotate(0)" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="226.62" y="373.51" width="99.75" height="18" rx="5" fill="#0c0a12" opacity=".86"/>
+<text x="276.5" y="386.89" font-size="12.5" font-weight="600" fill="#f6f5fa" text-anchor="middle" data-box="122 373.51 309 18">GET /orders</text>
+</g>
+<g class="r407542x" opacity="0" style="animation:r407542k10 19.56s linear infinite"><path d="M0-4.5L-30 0L0 4.5Z" fill="#a78bfa" opacity=".4"/><circle r="10" fill="#a78bfa" opacity=".18"/><circle r="5.2" fill="#a78bfa"/><circle r="2" fill="#fff"/></g>
+<g style="animation:r407542k11 19.56s cubic-bezier(.22,.8,.3,1) infinite">
+<path d="M437 438.51L116 438.51" fill="none" stroke="#4ade80" stroke-width="1.8"/>
+<path d="M-7-4.5L1 0L-7 4.5" transform="translate(116 438.51) rotate(180)" fill="none" stroke="#4ade80" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="244.47" y="415.51" width="64.06" height="18" rx="5" fill="#0c0a12" opacity=".86"/>
+<text x="276.5" y="428.89" font-size="12.5" font-weight="600" fill="#f6f5fa" text-anchor="middle" data-box="122 415.51 309 18">200 OK</text>
+</g>
+<g class="r407542x" opacity="0" style="animation:r407542k12 19.56s linear infinite"><path d="M0-4.5L-30 0L0 4.5Z" fill="#4ade80" opacity=".4"/><circle r="10" fill="#4ade80" opacity=".18"/><circle r="5.2" fill="#4ade80"/><circle r="2" fill="#fff"/></g>
+<g transform="translate(99 438.51)"><g style="animation:r407542k13 19.56s cubic-bezier(.22,.8,.3,1) infinite"><circle r="10" fill="#0c0a12" stroke="#4ade80" stroke-width="2"/><path d="M-4 0L-1 3L4.5-3.5" fill="none" stroke="#4ade80" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g style="animation:r407542k14 19.56s cubic-bezier(.22,.8,.3,1) infinite" opacity="0">
+<text x="440" y="498.07" font-size="14.5" font-weight="500" fill="#bbb8c7" text-anchor="middle" data-box="28 471 824 44">The app asks for data with the token it has</text>
+</g>
+<g style="animation:r407542k15 19.56s cubic-bezier(.22,.8,.3,1) infinite" opacity="0">
+<text x="440" y="498.07" font-size="14.5" font-weight="500" fill="#bbb8c7" text-anchor="middle" data-box="28 471 824 44">The token lived 15 minutes and is over</text>
+</g>
+<g style="animation:r407542k16 19.56s cubic-bezier(.22,.8,.3,1) infinite" opacity="0">
+<text x="440" y="498.07" font-size="14.5" font-weight="500" fill="#bbb8c7" text-anchor="middle" data-box="28 471 824 44">The app trades the long-lived key for a new token</text>
+</g>
+<g style="animation:r407542k17 19.56s cubic-bezier(.22,.8,.3,1) infinite" opacity="0">
+<text x="440" y="498.07" font-size="14.5" font-weight="500" fill="#bbb8c7" text-anchor="middle" data-box="28 471 824 44">The same request goes out again, now with a valid token</text>
+</g>
+<g style="animation:r407542k18 19.56s cubic-bezier(.22,.8,.3,1) infinite">
+<text x="440" y="498.07" font-size="14.5" font-weight="500" fill="#bbb8c7" text-anchor="middle" data-box="28 471 824 44">The person never noticed</text>
+</g>
+<rect x="365" y="523" width="20" height="3.4" rx="1.7" fill="#4b455f"/>
+<rect x="365" y="523" width="20" height="3.4" rx="1.7" fill="#a78bfa" style="animation:r407542k19 19.56s cubic-bezier(.22,.8,.3,1) infinite"/>
+<rect x="391" y="523" width="20" height="3.4" rx="1.7" fill="#4b455f"/>
+<rect x="391" y="523" width="20" height="3.4" rx="1.7" fill="#a78bfa" style="animation:r407542k20 19.56s cubic-bezier(.22,.8,.3,1) infinite"/>
+<rect x="417" y="523" width="20" height="3.4" rx="1.7" fill="#4b455f"/>
+<rect x="417" y="523" width="20" height="3.4" rx="1.7" fill="#a78bfa" style="animation:r407542k21 19.56s cubic-bezier(.22,.8,.3,1) infinite"/>
+<rect x="443" y="523" width="20" height="3.4" rx="1.7" fill="#4b455f"/>
+<rect x="443" y="523" width="20" height="3.4" rx="1.7" fill="#a78bfa" style="animation:r407542k22 19.56s cubic-bezier(.22,.8,.3,1) infinite"/>
+<rect x="469" y="523" width="20" height="3.4" rx="1.7" fill="#4b455f"/>
+<rect x="469" y="523" width="20" height="3.4" rx="1.7" fill="#a78bfa" style="animation:r407542k23 19.56s cubic-bezier(.22,.8,.3,1) infinite"/>
+<rect x="495" y="523" width="20" height="3.4" rx="1.7" fill="#4b455f"/>
+<rect x="495" y="523" width="20" height="3.4" rx="1.7" fill="#a78bfa" style="animation:r407542k18 19.56s cubic-bezier(.22,.8,.3,1) infinite"/>
+</g></svg>

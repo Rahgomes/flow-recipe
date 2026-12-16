@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 400 506" width="400" height="506" role="img" aria-labelledby="r99c695t r99c695d" lang="en" data-duration="6.2" data-steps="0.7 1.6 2.5 3.4">
+<title id="r99c695t">What changed in version 2.0</title><desc id="r99c695d">Fictional release. The dashed mark shows where version 1.0 was</desc>
+<style>#r99c695 text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}#r99c695 text.r99c695m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}@keyframes r99c695k0{0%{opacity:0.48}11.29%{opacity:0.48}17.74%{opacity:1}92.74%{opacity:1}100%{opacity:0.48}}@keyframes r99c695k1{0%{transform:scaleX(0)}14.52%{transform:scaleX(0)}30.65%{transform:scaleX(1);opacity:1}92.74%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}@keyframes r99c695k2{0%{opacity:0.48}25.81%{opacity:0.48}32.26%{opacity:1}92.74%{opacity:1}100%{opacity:0.48}}@keyframes r99c695k3{0%{transform:scaleX(0)}29.03%{transform:scaleX(0)}45.16%{transform:scaleX(1);opacity:1}92.74%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}@keyframes r99c695k4{0%{opacity:0.48}40.32%{opacity:0.48}46.77%{opacity:1}92.74%{opacity:1}100%{opacity:0.48}}@keyframes r99c695k5{0%{transform:scaleX(0)}43.55%{transform:scaleX(0)}59.68%{transform:scaleX(1);opacity:1}92.74%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}@keyframes r99c695k6{0%{opacity:0.48}54.84%{opacity:0.48}61.29%{opacity:1}92.74%{opacity:1}100%{opacity:0.48}}@keyframes r99c695k7{0%{transform:scaleX(0)}58.06%{transform:scaleX(0)}74.19%{transform:scaleX(1);opacity:1}92.74%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}@media (prefers-reduced-motion:reduce){#r99c695 *{animation:none!important}}#still:target *{animation:none!important}</style>
+<defs><pattern id="r99c695g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#5f5745" opacity=".38"/></pattern><linearGradient id="r99c695b" x2="1" y2="1"><stop stop-color="#12100a"/><stop offset="1" stop-color="#201315"/></linearGradient><radialGradient id="r99c695h" gradientUnits="userSpaceOnUse" cx="328" cy="0" r="168"><stop stop-color="#fbbf24" stop-opacity=".16"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></radialGradient></defs>
+<g id="r99c695"><rect x=".6" y=".6" width="398.8" height="504.8" rx="18" fill="url(#r99c695b)" stroke="#5f5745" stroke-width="1.2"/><rect x="1" y="1" width="398" height="504" rx="17" fill="url(#r99c695g)"/><rect x="1" y="1" width="398" height="504" rx="17" fill="url(#r99c695h)"/>
+<text x="18" y="46.84" font-size="22" font-weight="750" fill="#faf8f5" letter-spacing="-.2">What changed in <tspan fill="#fbbf24">version 2.0</tspan></text>
+<text x="18" y="69.39" font-size="13" font-weight="400" fill="#c7c3b8">Fictional release. The dashed mark</text>
+<text x="18" y="86.94" font-size="13" font-weight="400" fill="#c7c3b8">shows where version 1.0 was</text>
+<rect x="18" y="109.94" width="175" height="182" rx="16" fill="#000" opacity=".13"/>
+<rect x="18" y="105.94" width="175" height="182" rx="16" fill="#26231a" stroke="#5f5745" stroke-width="1.2"/>
+<rect x="36" y="105.34" width="46" height="2.4" rx="1.2" fill="#fbbf24"/>
+<g style="animation:r99c695k0 6.2s cubic-bezier(.22,.8,.3,1) infinite">
+<g transform="translate(52 137.9) scale(0.6)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="26" fill="#363226" stroke="#fbbf24"/><circle cx="0" cy="0" r="20" fill="#12100a" stroke="none"/><path d="M0-12V0L9 6" fill="none" stroke="#fbbf24" stroke-width="3.2"/><path d="M0-18V-17M0 17V18M-18 0H-17M17 0H18" fill="none" stroke="#faf8f5" stroke-width="2"/></g>
+<text x="34" y="193.84" font-size="34" font-weight="800" fill="#fbbf24" data-box="34 159.94 143 44">1.2 s</text>
+<text x="34" y="225.66" font-size="13.5" font-weight="600" fill="#faf8f5" data-box="34 203.94 143 34">Cold start</text>
+<text x="34" y="251.97" font-size="11.5" font-weight="400" fill="#c7c3b8" data-box="34 237.94 143 20">was 3.1 s</text>
+</g>
+<rect x="34" y="263.94" width="143" height="9" rx="4.5" fill="#363226" stroke="#5f5745" stroke-width="1"/>
+<g transform="translate(34.0 263.9)"><rect width="55.8" height="9" rx="4.5" fill="#fbbf24" style="animation:r99c695k1 6.2s cubic-bezier(.22,.8,.3,1) infinite"/></g>
+<path d="M177.0 258.94V277.94" stroke="#faf8f5" stroke-width="2" stroke-dasharray="3 2.5"/>
+<rect x="207" y="109.94" width="175" height="182" rx="16" fill="#000" opacity=".13"/>
+<rect x="207" y="105.94" width="175" height="182" rx="16" fill="#26231a" stroke="#5f5745" stroke-width="1.2"/>
+<rect x="225" y="105.34" width="46" height="2.4" rx="1.2" fill="#4ade80"/>
+<g style="animation:r99c695k2 6.2s cubic-bezier(.22,.8,.3,1) infinite">
+<g transform="translate(241 137.9) scale(0.6)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M0-27L22-19V-2C22 13 13 22 0 28C-13 22-22 13-22-2V-19Z" fill="#363226" stroke="#4ade80" stroke-width="2"/><path d="M0-27L22-19V-2C22 13 13 22 0 28Z" fill="#4ade80" stroke="none" stroke-width="1" opacity=".2"/><path d="M-9 0L-2 7L11-8" fill="none" stroke="#4ade80" stroke-width="3.6"/></g>
+<text x="223" y="193.84" font-size="34" font-weight="800" fill="#4ade80" data-box="223 159.94 143 44">94%</text>
+<text x="223" y="225.66" font-size="13.5" font-weight="600" fill="#faf8f5" data-box="223 203.94 143 34">Test coverage</text>
+<text x="223" y="251.97" font-size="11.5" font-weight="400" fill="#c7c3b8" data-box="223 237.94 143 20">was 61%</text>
+</g>
+<rect x="223" y="263.94" width="143" height="9" rx="4.5" fill="#363226" stroke="#5f5745" stroke-width="1"/>
+<g transform="translate(223.0 263.9)"><rect width="134.4" height="9" rx="4.5" fill="#4ade80" style="animation:r99c695k3 6.2s cubic-bezier(.22,.8,.3,1) infinite"/></g>
+<path d="M310.2 258.94V277.94" stroke="#faf8f5" stroke-width="2" stroke-dasharray="3 2.5"/>
+<rect x="18" y="305.94" width="175" height="182" rx="16" fill="#000" opacity=".13"/>
+<rect x="18" y="301.94" width="175" height="182" rx="16" fill="#26231a" stroke="#5f5745" stroke-width="1.2"/>
+<rect x="36" y="301.34" width="46" height="2.4" rx="1.2" fill="#fbbf24"/>
+<g style="animation:r99c695k4 6.2s cubic-bezier(.22,.8,.3,1) infinite">
+<g transform="translate(52 333.9) scale(0.6)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M0-28L26-15V14L0 28L-26 14V-15Z" fill="#363226" stroke="#fbbf24" stroke-width="1.6"/><path d="M-26-15L0-2L26-15M0-2V28" fill="none" stroke="#fbbf24" stroke-width="1.6"/><path d="M-13-21.5L13-8.5V2" fill="none" stroke="#fb7185" stroke-width="3"/></g>
+<text x="34" y="389.84" font-size="34" font-weight="800" fill="#fbbf24" data-box="34 355.94 143 44">18 MB</text>
+<text x="34" y="421.67" font-size="13.5" font-weight="600" fill="#faf8f5" data-box="34 399.94 143 34">Download size</text>
+<text x="34" y="447.96" font-size="11.5" font-weight="400" fill="#c7c3b8" data-box="34 433.94 143 20">was 42 MB</text>
+</g>
+<rect x="34" y="459.94" width="143" height="9" rx="4.5" fill="#363226" stroke="#5f5745" stroke-width="1"/>
+<g transform="translate(34.0 459.9)"><rect width="61.5" height="9" rx="4.5" fill="#fbbf24" style="animation:r99c695k5 6.2s cubic-bezier(.22,.8,.3,1) infinite"/></g>
+<path d="M177.0 454.94V473.94" stroke="#faf8f5" stroke-width="2" stroke-dasharray="3 2.5"/>
+<rect x="207" y="305.94" width="175" height="182" rx="16" fill="#000" opacity=".13"/>
+<rect x="207" y="301.94" width="175" height="182" rx="16" fill="#26231a" stroke="#5f5745" stroke-width="1.2"/>
+<rect x="225" y="301.34" width="46" height="2.4" rx="1.2" fill="#4ade80"/>
+<g style="animation:r99c695k6 6.2s cubic-bezier(.22,.8,.3,1) infinite">
+<g transform="translate(241 333.9) scale(0.6)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-16 28V-27" fill="none" stroke="#4ade80" stroke-width="3.2"/><path d="M-15-26C-4-32 4-18 20-25V2C4 9-4-5-15 1Z" fill="#4ade80" stroke="#4ade80" stroke-width="1.6" fill-opacity=".4"/></g>
+<text x="223" y="389.84" font-size="34" font-weight="800" fill="#4ade80" data-box="223 355.94 143 44">0</text>
+<text x="223" y="421.67" font-size="13.5" font-weight="600" fill="#faf8f5" data-box="223 399.94 143 34">Open critical bugs</text>
+<text x="223" y="447.96" font-size="11.5" font-weight="400" fill="#c7c3b8" data-box="223 433.94 143 20">was 7</text>
+</g>
+<rect x="223" y="459.94" width="143" height="9" rx="4.5" fill="#363226" stroke="#5f5745" stroke-width="1"/>
+<g transform="translate(223.0 459.9)"><rect width="2.9" height="9" rx="4.5" fill="#4ade80" style="animation:r99c695k7 6.2s cubic-bezier(.22,.8,.3,1) infinite"/></g>
+<path d="M323.1 454.94V473.94" stroke="#faf8f5" stroke-width="2" stroke-dasharray="3 2.5"/>
+</g></svg>
