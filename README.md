@@ -146,9 +146,23 @@ Copy an example, change the texts and build again. `--snippet` prints the HTML t
 </details>
 
 <details>
+<summary><b>Set your own rules: brand, languages, folders</b></summary>
+
+Create a `LOCAL.md` inside the `flow-recipe` folder. The agent reads it first, git ignores it, and an
+update does not touch it. For example:
+
+```markdown
+- Our color is #e11d48. Sign every scene with example.com.
+- Always English and Spanish, wide and tall.
+- Save the files in docs/images.
+```
+
+</details>
+
+<details>
 <summary><b>Update or remove</b></summary>
 
-With git, run `git pull` inside the folder. With the ZIP, replace the folder by the new one.
+With git, run `git pull` inside the folder. With the ZIP, extract the new one over the folder.
 To remove the skill, delete the folder. Nothing is installed outside it.
 
 </details>

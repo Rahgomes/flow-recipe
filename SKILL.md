@@ -11,6 +11,9 @@ metadata:
 You write what the scene says. The engine decides positions, sizes, colors and timing.
 Never write SVG coordinates for something a ready kind can draw.
 
+If there is a `LOCAL.md` next to this file, read it first: it has the rules of this team and wins over the
+text below.
+
 `RECIPE` below is `python3 <folder of this file>/recipe.py`.
 
 ## Steps
