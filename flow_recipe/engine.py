@@ -341,8 +341,9 @@ class Scene:
                  f'<rect x="1" y="1" width="{self.w - 2}" height="{self.h - 2}" rx="17" fill="url(#{u}g)"/>'
                  f'<rect x="1" y="1" width="{self.w - 2}" height="{self.h - 2}" rx="17" fill="url(#{u}h)"/>')
         body = "\n".join(x for k in ("back", "lines", "moving", "front") for x in self.layers[k])
+        steps = " ".join(n(round(t, 2)) for t in self.steps)
         return (f'<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 {self.w} {self.h}" width="{self.w}" height="{self.h}" role="img" '
-                f'aria-labelledby="{u}t {u}d" lang="{self.lang}" data-duration="{n(float(self.dur))}" data-steps="{' '.join(n(round(t, 2)) for t in self.steps)}">\n<title id="{u}t">{escape(self.title)}</title>'
+                f'aria-labelledby="{u}t {u}d" lang="{self.lang}" data-duration="{n(float(self.dur))}" data-steps="{steps}">\n<title id="{u}t">{escape(self.title)}</title>'
                 f'<desc id="{u}d">{escape(self.desc)}</desc>\n<style>{css}</style>\n<defs>{grid}{back}{"".join(self.defs)}</defs>\n'
                 f'<g id="{u}">{frame}\n{body}\n</g></svg>\n')
 

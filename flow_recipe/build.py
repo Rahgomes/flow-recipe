@@ -21,7 +21,9 @@ def languages(value, found=None):
             found.update(dict.fromkeys(value))
         else:
             for k, v in value.items():
-                if k != "mark":  # {"pay": "ok"} looks like a language, but it is a node
+                if k == "set" and isinstance(v, dict):  # keys are nodes, only the notes have languages
+                    languages(list(v.values()), found)
+                elif k != "mark":  # {"pay": "ok"} looks like a language, but it is a node
                     languages(v, found)
     elif isinstance(value, list):
         for v in value:

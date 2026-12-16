@@ -14,7 +14,7 @@ An agent skill that turns an explanation into an animated scene: **SVG** for you
 ![No dependencies to build](https://img.shields.io/badge/build-plain%20Python-fbbf24?style=flat-square)
 ![Claude Code and Codex](https://img.shields.io/badge/works%20with-Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20any%20agent-d38bff?style=flat-square)
 
-[Quick start](#quick-start) · [What you can make](#what-you-can-make) · [How it works](#how-it-works) · [Scene format](references/scene-format.md) · [Contribute](CONTRIBUTING.md)
+[Install](#quick-start) · [What you can make](#what-you-can-make) · [How it works](#how-it-works) · [Where it plays](#where-it-plays) · [Scene format](references/scene-format.md) · [Contribute](CONTRIBUTING.md)
 
 </div>
 
@@ -54,16 +54,64 @@ over. Here the agent writes only **what the scene says**; code takes care of the
 
 ## Quick start
 
-**Claude Code**
+<picture>
+  <source media="(prefers-color-scheme: dark) and (min-width: 768px)" srcset="docs/images/install-dark.svg">
+  <source media="(prefers-color-scheme: light) and (min-width: 768px)" srcset="docs/images/install-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/install-dark-tall.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/images/install-light-tall.svg">
+  <img src="docs/images/install-light.svg" alt="Three steps: download the ZIP, copy the whole folder to where your agent reads skills, and ask for the animation" width="100%">
+</picture>
+
+### 1. Get the folder
+
+**Without git:** [download flow-recipe.zip](https://github.com/Rahgomes/flow-recipe/releases/latest/download/flow-recipe.zip)
+and extract it. You get one folder, `flow-recipe`, with only what the skill needs.
+
+**With git:** run the line for your agent, and skip step 2.
 
 ```bash
+# Claude Code
 git clone --depth 1 https://github.com/Rahgomes/flow-recipe ~/.claude/skills/flow-recipe
+
+# Codex, Gemini CLI
+git clone --depth 1 https://github.com/Rahgomes/flow-recipe ~/.agents/skills/flow-recipe
 ```
 
-**Codex CLI**: same command, into `~/.codex/skills/flow-recipe`. **Other agents**: clone it anywhere
-and ask the agent to read `SKILL.md`.
+### 2. Copy it to where your agent reads skills
 
-Then just talk:
+Drag the folder in VS Code or in your file manager. Create the parent folders if they do not exist.
+
+| Agent | Only in one project | In all your projects |
+| --- | --- | --- |
+| Claude Code | `.claude/skills/flow-recipe` | `~/.claude/skills/flow-recipe` |
+| Codex | `.agents/skills/flow-recipe` | `~/.agents/skills/flow-recipe` |
+| Gemini CLI | `.agents/skills/flow-recipe` | `~/.agents/skills/flow-recipe` |
+| GitHub Copilot in VS Code | `.github/skills/flow-recipe` | `~/.copilot/skills/flow-recipe` |
+| Another agent | any folder | ask it to read `flow-recipe/SKILL.md` |
+
+In a project, it looks like this:
+
+```text
+your-project/
+├── .claude/
+│   └── skills/
+│       └── flow-recipe/
+│           ├── SKILL.md       the instructions your agent reads first
+│           ├── recipe.py      the command that draws
+│           ├── flow_recipe/   the engine: layouts, objects, themes
+│           ├── references/    details the agent opens only when needed
+│           ├── examples/      scenes to start from
+│           └── tools/         review in a browser and export to MP4 or GIF
+└── src/
+```
+
+> [!IMPORTANT]
+> Copy the **whole folder**, not only `SKILL.md`. Many skills are a single Markdown file. This one also
+> brings the code that draws, so your agent writes a short scene instead of hundreds of lines of SVG.
+
+### 3. Ask
+
+Open a new session of your agent in the project and say what you need:
 
 > "Make an animated diagram of our login for the README."
 >
@@ -71,16 +119,43 @@ Then just talk:
 >
 > "Show before and after the migration, in English and Japanese, and give me an MP4 for LinkedIn."
 
-Prefer to do it by hand? Building needs only Python 3.9 or newer:
+The agent finds the skill by the request. To call it by name in Claude Code, type `/flow-recipe`.
+
+### What you need installed
+
+| To | You need |
+| --- | --- |
+| create the SVG files | Python 3.9 or newer, nothing else |
+| review in a browser, export MP4, GIF or WebP | Node and Playwright, plus ffmpeg to export |
+
+`python3 recipe.py doctor` says what is missing.
+
+<details>
+<summary><b>Use it by hand, without an agent</b></summary>
+
+Inside the `flow-recipe` folder:
 
 ```bash
 python3 recipe.py build examples/agent-loop.json --out out --snippet
-python3 recipe.py doctor     # what review and export need: Node, Playwright, ffmpeg
 python3 recipe.py review out/*.svg
 python3 recipe.py export out/agent-loop-en-dark.svg --format mp4
 ```
 
+Copy an example, change the texts and build again. `--snippet` prints the HTML to paste in your page.
+
+</details>
+
+<details>
+<summary><b>Update or remove</b></summary>
+
+With git, run `git pull` inside the folder. With the ZIP, replace the folder by the new one.
+To remove the skill, delete the folder. Nothing is installed outside it.
+
+</details>
+
 ## What you can make
+
+[Flow](#flow) · [Sequence](#sequence) · [Story](#story) · [Compare](#compare) · [Cycle](#cycle) · [Timeline](#timeline) · [Stats](#stats) · [Terminal](#terminal) · [Objects and themes](#objects-and-themes)
 
 ### Flow
 

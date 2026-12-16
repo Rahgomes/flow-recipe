@@ -7,5 +7,6 @@
 - Dark and light, wide and tall, and any number of languages from one scene file.
 - State changes in flows: notes that change, objects that travel, marks that stay.
 - Small drawings inside comparisons and stories: pipeline, terminal and track.
+- `flow-recipe.zip` with only what the skill needs, for people who do not use git.
 - 50 drawn objects and a full palette from one brand color, with corrected contrast.
 - `check` for the file, `review` in a real browser with a contact sheet, `export` to MP4, GIF and WebP.

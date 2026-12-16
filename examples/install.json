@@ -1,0 +1,22 @@
+{
+  "kind": "story",
+  "title": "From download to your first scene",
+  "highlight": "first scene",
+  "subtitle": "Copy one folder, then ask in your own words",
+  "theme": "violet",
+  "formats": ["wide", "tall"],
+  "panels": [
+    {"tag": "DOWNLOAD", "title": "Get the folder", "object": "package",
+     "text": "One ZIP with everything the skill needs. Git works too.",
+     "chips": [{"label": "File", "code": "flow-recipe.zip"}],
+     "say": "Download the ZIP and extract it"},
+    {"tag": "COPY", "title": "Put it in place", "object": "folder",
+     "text": "Copy the whole folder to where your agent reads skills.",
+     "chips": [{"label": "Claude Code", "code": ".claude/skills/"}, {"label": "Codex", "code": ".agents/skills/"}],
+     "say": "The whole folder goes, not only SKILL.md"},
+    {"tag": "ASK", "title": "Say what you need", "object": "robot",
+     "text": "Animate our login for the README, in our color.",
+     "chips": [{"label": "You get", "code": "login-dark.svg"}, {"label": "And", "code": "login-light.svg"}],
+     "say": "The agent finds the skill by itself"}
+  ]
+}

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 400 918" width="400" height="918" role="img" aria-labelledby="rcbc9c8t rcbc9c8d" lang="en" data-duration="10.4" data-steps="0.7 3.12 5.81">
+<title id="rcbc9c8t">From download to your first scene</title><desc id="rcbc9c8d">Copy one folder, then ask in your own words</desc>
+<style>#rcbc9c8 text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}#rcbc9c8 text.rcbc9c8m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}@keyframes rcbc9c8k0{0%{opacity:0.48}11.54%{opacity:0.48}15.38%{opacity:1}95.67%{opacity:1}100%{opacity:0.48}}@keyframes rcbc9c8k1{0%{opacity:0;transform:translate(64px,339.2px) rotate(90deg)}24.04%{opacity:0;transform:translate(64px,339.2px) rotate(90deg)}25.19%{opacity:1;transform:translate(64px,339.2px) rotate(90deg)}29.52%{opacity:1;transform:translate(64px,362.2px) rotate(90deg)}31.06%{opacity:0;transform:translate(64px,362.2px) rotate(90deg)}100%{opacity:0;transform:translate(64px,362.2px) rotate(90deg)}}@keyframes rcbc9c8k2{0%{opacity:0.48}30%{opacity:0.48}33.85%{opacity:1}95.67%{opacity:1}100%{opacity:0.48}}@keyframes rcbc9c8k3{0%{opacity:0.48}34.81%{opacity:0.48}38.65%{opacity:1}95.67%{opacity:1}100%{opacity:0.48}}@keyframes rcbc9c8k4{0%{opacity:0.48}39.13%{opacity:0.48}42.98%{opacity:1}95.67%{opacity:1}100%{opacity:0.48}}@keyframes rcbc9c8k5{0%{opacity:0;transform:translate(64px,587.2px) rotate(90deg)}49.9%{opacity:0;transform:translate(64px,587.2px) rotate(90deg)}51.06%{opacity:1;transform:translate(64px,587.2px) rotate(90deg)}55.38%{opacity:1;transform:translate(64px,610.2px) rotate(90deg)}56.92%{opacity:0;transform:translate(64px,610.2px) rotate(90deg)}100%{opacity:0;transform:translate(64px,610.2px) rotate(90deg)}}@keyframes rcbc9c8k6{0%{opacity:0.48}55.87%{opacity:0.48}59.71%{opacity:1}95.67%{opacity:1}100%{opacity:0.48}}@keyframes rcbc9c8k7{0%{opacity:0.48}60.67%{opacity:0.48}64.52%{opacity:1}95.67%{opacity:1}100%{opacity:0.48}}@keyframes rcbc9c8k8{0%{opacity:0.48}65%{opacity:0.48}68.85%{opacity:1}95.67%{opacity:1}100%{opacity:0.48}}@keyframes rcbc9c8k9{0%{opacity:0}6.73%{opacity:0}9.13%{opacity:1}27.6%{opacity:1}30%{opacity:0}100%{opacity:0}}@keyframes rcbc9c8k10{0%{opacity:0}30%{opacity:0}32.4%{opacity:1}53.46%{opacity:1}55.87%{opacity:0}100%{opacity:0}}@keyframes rcbc9c8k11{0%{opacity:0}55.87%{opacity:0}58.27%{opacity:1}95.67%{opacity:1}100%{opacity:0}}@keyframes rcbc9c8k12{0%{opacity:0}6.73%{opacity:0}9.13%{opacity:1}95.67%{opacity:1}100%{opacity:0}}@keyframes rcbc9c8k13{0%{opacity:0}30%{opacity:0}32.4%{opacity:1}95.67%{opacity:1}100%{opacity:0}}@media (prefers-reduced-motion:reduce){#rcbc9c8 *{animation:none!important}}#still:target *{animation:none!important}</style>
+<defs><pattern id="rcbc9c8g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#4b455f" opacity=".38"/></pattern><linearGradient id="rcbc9c8b" x2="1" y2="1"><stop stop-color="#0c0a12"/><stop offset="1" stop-color="#20131a"/></linearGradient><radialGradient id="rcbc9c8h" gradientUnits="userSpaceOnUse" cx="328" cy="0" r="168"><stop stop-color="#a78bfa" stop-opacity=".16"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient></defs>
+<g id="rcbc9c8"><rect x=".6" y=".6" width="398.8" height="916.8" rx="18" fill="url(#rcbc9c8b)" stroke="#4b455f" stroke-width="1.2"/><rect x="1" y="1" width="398" height="916" rx="17" fill="url(#rcbc9c8g)"/><rect x="1" y="1" width="398" height="916" rx="17" fill="url(#rcbc9c8h)"/>
+<path d="M64 343.23L64 361.23" fill="none" stroke="#4b455f" stroke-width="1.8"/>
+<path d="M-7-4.5L1 0L-7 4.5" transform="translate(64 361.23) rotate(90)" fill="none" stroke="#4b455f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M64 591.23L64 609.23" fill="none" stroke="#4b455f" stroke-width="1.8"/>
+<path d="M-7-4.5L1 0L-7 4.5" transform="translate(64 609.23) rotate(90)" fill="none" stroke="#4b455f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="18" y="46.84" font-size="22" font-weight="750" fill="#f6f5fa" letter-spacing="-.2">From download to</text>
+<text x="18" y="73.68" font-size="22" font-weight="750" fill="#f6f5fa" letter-spacing="-.2">your <tspan fill="#a78bfa">first scene</tspan></text>
+<text x="18" y="96.23" font-size="13" font-weight="400" fill="#bbb8c7">Copy one folder, then ask in your own words</text>
+<rect x="18" y="119.23" width="364" height="228" rx="18" fill="#000" opacity=".13"/>
+<rect x="18" y="115.23" width="364" height="228" rx="18" fill="#1d1a26" stroke="#4b455f" stroke-width="1.2"/>
+<rect x="36" y="114.63" width="46" height="2.4" rx="1.2" fill="#a78bfa"/>
+<g>
+<rect x="26" y="123.23" width="76" height="114" rx="12" fill="#0c0a12" stroke="#4b455f" stroke-width="1.2"/>
+<ellipse cx="64.0" cy="214.23000000000002" rx="25" ry="5" fill="#000" opacity=".2"/>
+<g transform="translate(64 179.2) scale(1.05)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M0-28L26-15V14L0 28L-26 14V-15Z" fill="#2a2636" stroke="#a78bfa" stroke-width="1.6"/><path d="M-26-15L0-2L26-15M0-2V28" fill="none" stroke="#a78bfa" stroke-width="1.6"/><path d="M-13-21.5L13-8.5V2" fill="none" stroke="#f472b6" stroke-width="3"/></g>
+<text x="122" y="141.43" font-size="12" font-weight="750" fill="#a78bfa" data-box="122 129.23 248 16">1 DOWNLOAD</text>
+<text x="122" y="169.63" font-size="16" font-weight="700" fill="#f6f5fa" data-box="122 147.23 248 33.6">Get the folder</text>
+<text x="122" y="195.51" font-size="13" font-weight="400" fill="#bbb8c7" data-box="122 182.51 248 48.72">One ZIP with everything the</text>
+<text x="122" y="212.41" font-size="13" font-weight="400" fill="#bbb8c7" data-box="122 182.51 248 48.72">skill needs. Git works too.</text>
+</g>
+<g style="animation:rcbc9c8k0 10.4s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="28" y="247.23" width="344" height="40" rx="10" fill="#2a2636" stroke="#4b455f" stroke-width="1.2"/>
+<rect x="28" y="256.23" width="3" height="22" rx="1.5" fill="#a78bfa"/>
+<text x="42" y="262.66" font-size="11.5" font-weight="500" fill="#bbb8c7" data-box="42 250.23 320 16.8">File</text>
+<text x="42" y="280.58" font-size="13" font-weight="600" fill="#f6f5fa" class="rcbc9c8m" data-box="42 266.03 320 20">flow-recipe.zip</text>
+</g>
+<rect x="18" y="367.23" width="364" height="228" rx="18" fill="#000" opacity=".13"/>
+<rect x="18" y="363.23" width="364" height="228" rx="18" fill="#1d1a26" stroke="#4b455f" stroke-width="1.2"/>
+<rect x="36" y="362.63" width="46" height="2.4" rx="1.2" fill="#f472b6"/>
+<g class="rcbc9c8x" opacity="0" style="animation:rcbc9c8k1 10.4s linear infinite"><path d="M0-4.5L-30 0L0 4.5Z" fill="#f472b6" opacity=".4"/><circle r="10" fill="#f472b6" opacity=".18"/><circle r="5.2" fill="#f472b6"/><circle r="2" fill="#fff"/></g>
+<g style="animation:rcbc9c8k2 10.4s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="26" y="371.23" width="76" height="114" rx="12" fill="#0c0a12" stroke="#4b455f" stroke-width="1.2"/>
+<ellipse cx="64.0" cy="462.23" rx="25" ry="5" fill="#000" opacity=".2"/>
+<g transform="translate(64 427.2) scale(1.05)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-28-18H-8L-2-11H28V22H-28Z" fill="#2a2636" stroke="#f472b6" stroke-width="1.6"/><path d="M-28-3H28V22H-28Z" fill="#f472b6" stroke="#f472b6" stroke-width="1.6" fill-opacity=".28"/></g>
+<text x="122" y="389.43" font-size="12" font-weight="750" fill="#f472b6" data-box="122 377.23 248 16">2 COPY</text>
+<text x="122" y="417.63" font-size="16" font-weight="700" fill="#f6f5fa" data-box="122 395.23 248 33.6">Put it in place</text>
+<text x="122" y="443.51" font-size="13" font-weight="400" fill="#bbb8c7" data-box="122 430.51 248 48.72">Copy the whole folder to</text>
+<text x="122" y="460.41" font-size="13" font-weight="400" fill="#bbb8c7" data-box="122 430.51 248 48.72">where your agent reads skills.</text>
+</g>
+<g style="animation:rcbc9c8k3 10.4s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="28" y="495.23" width="344" height="40" rx="10" fill="#2a2636" stroke="#4b455f" stroke-width="1.2"/>
+<rect x="28" y="504.23" width="3" height="22" rx="1.5" fill="#f472b6"/>
+<text x="42" y="510.66" font-size="11.5" font-weight="500" fill="#bbb8c7" data-box="42 498.23 320 16.8">Claude Code</text>
+<text x="42" y="528.58" font-size="13" font-weight="600" fill="#f6f5fa" class="rcbc9c8m" data-box="42 514.03 320 20">.claude/skills/</text>
+</g>
+<g style="animation:rcbc9c8k4 10.4s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="28" y="541.23" width="344" height="40" rx="10" fill="#2a2636" stroke="#4b455f" stroke-width="1.2"/>
+<rect x="28" y="550.23" width="3" height="22" rx="1.5" fill="#f472b6"/>
+<text x="42" y="556.65" font-size="11.5" font-weight="500" fill="#bbb8c7" data-box="42 544.23 320 16.8">Codex</text>
+<text x="42" y="574.58" font-size="13" font-weight="600" fill="#f6f5fa" class="rcbc9c8m" data-box="42 560.03 320 20">.agents/skills/</text>
+</g>
+<rect x="18" y="615.23" width="364" height="228" rx="18" fill="#000" opacity=".13"/>
+<rect x="18" y="611.23" width="364" height="228" rx="18" fill="#1d1a26" stroke="#4b455f" stroke-width="1.2"/>
+<rect x="36" y="610.63" width="46" height="2.4" rx="1.2" fill="#4ade80"/>
+<g class="rcbc9c8x" opacity="0" style="animation:rcbc9c8k5 10.4s linear infinite"><path d="M0-4.5L-30 0L0 4.5Z" fill="#4ade80" opacity=".4"/><circle r="10" fill="#4ade80" opacity=".18"/><circle r="5.2" fill="#4ade80"/><circle r="2" fill="#fff"/></g>
+<g style="animation:rcbc9c8k6 10.4s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="26" y="619.23" width="76" height="114" rx="12" fill="#0c0a12" stroke="#4b455f" stroke-width="1.2"/>
+<ellipse cx="64.0" cy="710.23" rx="25" ry="5" fill="#000" opacity=".2"/>
+<g transform="translate(64 675.2) scale(1.05)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M0-20V-28" fill="none" stroke="#4ade80" stroke-width="2"/><circle cx="0" cy="-28" r="3" fill="#f472b6" stroke="none"/><rect x="-22" y="-20" width="44" height="32" rx="9" fill="#2a2636" stroke="#4ade80"/><rect x="-15" y="-13" width="30" height="17" rx="7" fill="#0c0a12" stroke="#4b455f"/><circle cx="-7" cy="-5" r="3.2" fill="#4ade80" stroke="none"/><circle cx="7" cy="-5" r="3.2" fill="#4ade80" stroke="none"/><path d="M-28-8V3M28-8V3" fill="none" stroke="#4ade80" stroke-width="3"/><path d="M-14 27V20C-14 15-9 15-5 15H5C9 15 14 15 14 20V27" fill="#2a2636" stroke="#4ade80" stroke-width="1.6"/></g>
+<text x="122" y="637.43" font-size="12" font-weight="750" fill="#4ade80" data-box="122 625.23 248 16">3 ASK</text>
+<text x="122" y="665.63" font-size="16" font-weight="700" fill="#f6f5fa" data-box="122 643.23 248 33.6">Say what you need</text>
+<text x="122" y="691.51" font-size="13" font-weight="400" fill="#bbb8c7" data-box="122 678.51 248 48.72">Animate our login for the</text>
+<text x="122" y="708.41" font-size="13" font-weight="400" fill="#bbb8c7" data-box="122 678.51 248 48.72">README, in our color.</text>
+</g>
+<g style="animation:rcbc9c8k7 10.4s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="28" y="743.23" width="344" height="40" rx="10" fill="#2a2636" stroke="#4b455f" stroke-width="1.2"/>
+<rect x="28" y="752.23" width="3" height="22" rx="1.5" fill="#4ade80"/>
+<text x="42" y="758.65" font-size="11.5" font-weight="500" fill="#bbb8c7" data-box="42 746.23 320 16.8">You get</text>
+<text x="42" y="776.58" font-size="13" font-weight="600" fill="#f6f5fa" class="rcbc9c8m" data-box="42 762.03 320 20">login-dark.svg</text>
+</g>
+<g style="animation:rcbc9c8k8 10.4s cubic-bezier(.22,.8,.3,1) infinite">
+<rect x="28" y="789.23" width="344" height="40" rx="10" fill="#2a2636" stroke="#4b455f" stroke-width="1.2"/>
+<rect x="28" y="798.23" width="3" height="22" rx="1.5" fill="#4ade80"/>
+<text x="42" y="804.65" font-size="11.5" font-weight="500" fill="#bbb8c7" data-box="42 792.23 320 16.8">And</text>
+<text x="42" y="822.58" font-size="13" font-weight="600" fill="#f6f5fa" class="rcbc9c8m" data-box="42 808.03 320 20">login-light.svg</text>
+</g>
+<g style="animation:rcbc9c8k9 10.4s cubic-bezier(.22,.8,.3,1) infinite" opacity="0">
+<text x="200" y="871.08" font-size="14.5" font-weight="500" fill="#bbb8c7" text-anchor="middle" data-box="28 844 344 44">Download the ZIP and extract it</text>
+</g>
+<g style="animation:rcbc9c8k10 10.4s cubic-bezier(.22,.8,.3,1) infinite" opacity="0">
+<text x="200" y="871.08" font-size="14.5" font-weight="500" fill="#bbb8c7" text-anchor="middle" data-box="28 844 344 44">The whole folder goes, not only SKILL.md</text>
+</g>
+<g style="animation:rcbc9c8k11 10.4s cubic-bezier(.22,.8,.3,1) infinite">
+<text x="200" y="871.08" font-size="14.5" font-weight="500" fill="#bbb8c7" text-anchor="middle" data-box="28 844 344 44">The agent finds the skill by itself</text>
+</g>
+<rect x="164" y="896" width="20" height="3.4" rx="1.7" fill="#4b455f"/>
+<rect x="164" y="896" width="20" height="3.4" rx="1.7" fill="#a78bfa" style="animation:rcbc9c8k12 10.4s cubic-bezier(.22,.8,.3,1) infinite"/>
+<rect x="190" y="896" width="20" height="3.4" rx="1.7" fill="#4b455f"/>
+<rect x="190" y="896" width="20" height="3.4" rx="1.7" fill="#a78bfa" style="animation:rcbc9c8k13 10.4s cubic-bezier(.22,.8,.3,1) infinite"/>
+<rect x="216" y="896" width="20" height="3.4" rx="1.7" fill="#4b455f"/>
+<rect x="216" y="896" width="20" height="3.4" rx="1.7" fill="#a78bfa" style="animation:rcbc9c8k11 10.4s cubic-bezier(.22,.8,.3,1) infinite"/>
+</g></svg>

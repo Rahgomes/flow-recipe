@@ -52,6 +52,17 @@ class Examples(Temp):
         self.assertEqual(len({d[2] for d in done}), 3)
         self.assertEqual(len({d[1].dur for d in done}), 1)
 
+    def test_node_ids_are_not_languages(self):
+        flow = {"kind": "flow", "title": "T", "nodes": [{"id": "ui", "label": "UI"}, {"id": "db", "label": "DB", "note": "old"}],
+                "edges": [["ui", "db"]], "steps": [{"path": ["ui", "db"], "carry": "key", "set": {"db": "new"}, "mark": {"db": "ok"}}]}
+        _, done = self.make(flow)
+        self.assertEqual(len(done), 2)
+        markup = done[0][0].read_text(encoding="utf-8")
+        self.assertIn(">old<", markup)
+        self.assertIn(">new<", markup)
+        flow["steps"][0]["set"] = {"db": {"en": "new", "pt": "novo"}}
+        self.assertEqual({d[2] for d in self.make(flow)[1]}, {"en", "pt"})
+
     def test_ids_never_clash_on_one_page(self):
         _, done = build.build(ROOT / "examples" / "checkout-flow.json", self.dir)
         self.assertEqual(len({d[1].uid for d in done}), len(done))
