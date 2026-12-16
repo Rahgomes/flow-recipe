@@ -124,6 +124,7 @@ class Scene:
         self.layers = {"back": [], "lines": [], "moving": [], "front": []}
         self.css, self.defs, self._names = [], [], {}
         self.title = self.desc = ""
+        self.brand_left = float("inf")
         self.steps, self.problems, self.where = [], [], ""
 
     # ---------- clock ----------
@@ -305,6 +306,9 @@ class Scene:
         """One small bar per step, filled as the story advances."""
         count, w = len(self.steps), 20
         left = (self.w - count * w - (count - 1) * 6) / 2
+        if left + count * (w + 6) + 6 > self.brand_left:  # narrow scene: the brand keeps the right side
+            left = 22
+            w = min(w, (self.brand_left - 18 - left) / count - 6)
         for i, t in enumerate(self.steps):
             x = left + i * (w + 6)
             self.rect(x, y, w, 3.4, self.c["line"], r=1.7)
@@ -314,6 +318,7 @@ class Scene:
         if not name:
             return
         width = text_width(name, 11, 600)
+        self.brand_left = self.w - 22 - width - (22 if logo else 0)
         self.text(self.w - 22, self.h - 13, name, 11, 600, self.c["sub"], "end")
         if logo:
             path = Path(logo)

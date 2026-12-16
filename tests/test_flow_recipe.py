@@ -1,6 +1,7 @@
 """python3 -m unittest discover tests"""
 import json
 import random
+import re
 import sys
 import tempfile
 import unittest
@@ -51,6 +52,16 @@ class Examples(Temp):
         _, done = build.build(ROOT / "examples" / "checkout-flow.json", self.dir)
         self.assertEqual(len({d[2] for d in done}), 3)
         self.assertEqual(len({d[1].dur for d in done}), 1)
+
+    def test_brand_and_progress_share_the_foot(self):
+        base = {"kind": "flow", "title": "T", "formats": ["tall"], "modes": ["dark"], "brand": "a-long-brand-name.example.com",
+                "nodes": [{"id": "a", "label": "A"}, {"id": "b", "label": "B"}], "edges": [["a", "b"]]}
+        for count in (2, 5, 8):
+            _, done = self.make({**base, "steps": [{"path": ["a", "b"], "say": f"Step {i}"} for i in range(count)]})
+            scene = done[0][1]
+            bars = re.findall(r'<rect x="([\d.]+)" y="[\d.]+" width="([\d.]+)" height="3.4"', done[0][0].read_text(encoding="utf-8"))
+            self.assertEqual(len(bars), count * 2)
+            self.assertLess(max(float(x) + float(w) for x, w in bars), scene.brand_left)
 
     def test_node_ids_are_not_languages(self):
         flow = {"kind": "flow", "title": "T", "nodes": [{"id": "ui", "label": "UI"}, {"id": "db", "label": "DB", "note": "old"}],

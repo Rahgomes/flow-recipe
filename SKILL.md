@@ -3,7 +3,7 @@ name: flow-recipe
 description: Creates animated explainers (SVG, plus GIF, MP4 and WebP) from a short scene file - flows, architecture and request paths, sequences, before/after comparisons, timelines, numbers, cycles, illustrated step-by-step stories and terminal demos. Dark and light, phone version, several languages, any brand color. Use when the user asks for an animated diagram, animated SVG or GIF, a moving flowchart, an animated README banner or image, or to animate a process, an architecture or a Mermaid flowchart. Not for data dashboards, logos, UI animation in an app or filmed video.
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Flow Recipe

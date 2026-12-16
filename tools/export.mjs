@@ -26,6 +26,11 @@ const folder = await fs.mkdtemp(path.join(os.tmpdir(), 'flow-recipe-'));
 const browser = await openBrowser();
 try {
   const { page, ms } = await openScene(browser, file, width);
+  // A video has no transparency: square corners, so nothing white shows around the scene.
+  await page.evaluate(() => {
+    const full = document.documentElement.viewBox.baseVal.width - 2;
+    for (const rect of document.querySelectorAll('svg > g > rect')) if (Number(rect.getAttribute('width')) >= full) rect.setAttribute('rx', 0);
+  });
   const frames = Math.max(1, Math.round(ms * fps / 1000));
   for (let i = 0; i < frames; i++) {
     await seek(page, i * 1000 / fps);
